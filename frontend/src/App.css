@@ -53,6 +53,16 @@
   to { transform: translateX(100%); }
 }
 
+.ng-eq {
+  height: 100%;
+  animation: ng-eq 0.9s ease-in-out infinite;
+  transform-origin: bottom;
+}
+@keyframes ng-eq {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .ng-ping { animation: none; }
 }

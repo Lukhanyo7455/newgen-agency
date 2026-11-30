@@ -21,6 +21,9 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 11 (2026-11-30)
+- Showreel optional sound: original AI instrumental (fal.ai cassetteai/music-generator via Universal Key, one-off script /app/scripts/gen_music.py) → /public/videos/showreel-music.m4a (48s, fades, loudness-normalised); Sound on/off pill synced to video, pauses with video, off by default
+
 ## Iteration 10 (2026-11-30)
 - Tools marquee now: HTML, CSS, JavaScript, React, Figma, Adobe Illustrator, Cloudflare, AI-assisted development
 - Home shows latest work (Portfolio home variant + View all work)
