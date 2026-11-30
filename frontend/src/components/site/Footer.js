@@ -29,7 +29,10 @@ export const Footer = () => (
             <ul className="mt-5 space-y-3 text-sm">
               <li><a href={wa()} target="_blank" rel="noopener noreferrer" data-testid="footer-whatsapp-link" className="text-zinc-200 hover:text-[#FF751F]">WhatsApp {CONTACT.phoneDisplay}</a></li>
               <li><a href={`mailto:${CONTACT.email}`} data-testid="footer-email-link" className="break-all text-zinc-200 hover:text-[#FF751F]">{CONTACT.email}</a></li>
-              <li className="text-zinc-400">South Africa</li>
+              <li data-testid="footer-address">
+                <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400">Address</p>
+                <address className="mt-1.5 not-italic text-zinc-200">Cape Town, South Africa</address>
+              </li>
             </ul>
           </div>
         </div>
@@ -42,6 +45,11 @@ export const Footer = () => (
     <div className="mx-auto flex max-w-[1400px] flex-col justify-between gap-2 px-5 py-6 text-xs text-zinc-400 sm:flex-row sm:px-8 lg:px-12">
       <p>© {new Date().getFullYear()} NEWGEN DESIGNS. All rights reserved.</p>
       <p>Your Vision. Our Digital Expertise.</p>
+    </div>
+    <div className="border-t border-white/10">
+      <p className="mx-auto max-w-[1400px] px-5 py-5 text-center text-xs text-zinc-400 sm:px-8 lg:px-12" data-testid="footer-made-by">
+        Website made by <Link to="/" className="font-semibold text-white hover:text-[#FF751F]">NEW<span className="text-[#FF751F]">GEN</span> DESIGNS</Link>
+      </p>
     </div>
   </footer>
 );
