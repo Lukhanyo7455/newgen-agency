@@ -8,6 +8,7 @@ import { Hero } from "@/components/site/Hero";
 import { Services } from "@/components/site/Services";
 import { Process } from "@/components/site/Process";
 import { Footer } from "@/components/site/Footer";
+import { WhatsAppFloat } from "@/components/site/WhatsAppFloat";
 import { AboutPage, ServicesPage, PricingPage, PortfolioPage, ContactPage } from "@/pages/SitePages";
 
 const SmoothScroll = () => {
@@ -44,7 +45,7 @@ const Home = () => {
   return (
     <>
       <Hero />
-      <Services />
+      <Services mockup />
       <Process />
     </>
   );
@@ -70,6 +71,7 @@ function App() {
         </Routes>
       </main>
       <Footer />
+      <WhatsAppFloat />
     </BrowserRouter>
   );
 }

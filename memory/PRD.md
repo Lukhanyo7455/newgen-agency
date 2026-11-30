@@ -21,6 +21,11 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 4 (2026-11-30)
+- Rebranded user's laptop/phone mockup to NEWGEN colours (AI edit; removed Omnix logo + rating stats) → /public/images/web-mockup.webp, shown on Home in the Website Design & Development card
+- 30% sale on all website + maintenance packages (SALE_PERCENT in site.js; was/now prices, badge, sale banner, WhatsApp messages, FAQ, contact options)
+- Floating WhatsApp button on every page
+
 ## Iteration 3 (2026-11-30)
 - Removed marquee and AI services (service card, add-on, package inclusion)
 - Multi-page site with routes: / (Hero, Services, Process), /about, /services, /pricing (+ add-ons + FAQ), /portfolio, /contact (+ FAQ)

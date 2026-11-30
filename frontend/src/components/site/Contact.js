@@ -1,11 +1,11 @@
 import { useState } from "react";
 import { Mail, MessageCircle, Phone } from "lucide-react";
-import { CONTACT, WEB_PACKAGES, MAINTENANCE_PACKAGES, SERVICES, wa } from "@/lib/site";
+import { CONTACT, WEB_PACKAGES, MAINTENANCE_PACKAGES, SERVICES, wa, salePrice } from "@/lib/site";
 import { Eyebrow, MaskLines, Reveal } from "./Motion";
 
 const OPTIONS = [
-  ...WEB_PACKAGES.map((p) => `${p.name} website (${p.price})`),
-  ...MAINTENANCE_PACKAGES.map((p) => `${p.name} maintenance (${p.price}/month)`),
+  ...WEB_PACKAGES.map((p) => `${p.name} website (${salePrice(p.price)}, 30% off)`),
+  ...MAINTENANCE_PACKAGES.map((p) => `${p.name} (${salePrice(p.price)}/month, 30% off)`),
   ...SERVICES.map((s) => s.title),
   "Additional services",
   "Not sure yet",

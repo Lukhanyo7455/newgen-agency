@@ -7,6 +7,12 @@ export const CONTACT = {
 export const wa = (text = "Hi NEWGEN DESIGNS, I'd like to get a quote.") =>
   `https://wa.me/${CONTACT.phoneIntl}?text=${encodeURIComponent(text)}`;
 
+export const SALE_PERCENT = 30;
+export const salePrice = (price) => {
+  const n = Math.round(Number(price.replace(/[^\d]/g, "")) * (1 - SALE_PERCENT / 100));
+  return `R${String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;
+};
+
 export const NAV = [
   { id: "about", label: "About" },
   { id: "services", label: "Services" },
@@ -135,11 +141,11 @@ export const FAQS = [
   },
   {
     q: "Is hosting included?",
-    a: "Yes. Hosting is included in the monthly maintenance fee: R350 per month for Launch and NPO websites, and R450 per month for Business websites.",
+    a: "Yes. Hosting is included in the monthly maintenance fee: normally R350 per month for Launch and NPO websites and R450 per month for Business websites, currently 30% off at R245 and R315.",
   },
   {
     q: "Do you offer special rates for non-profits?",
-    a: "Yes. Our NPO Website package is R4,500, with NPO maintenance at R350 per month.",
+    a: "Yes. Our NPO Website package is normally R4,500 (currently R3,150 with 30% off), with NPO maintenance normally R350 per month (currently R245).",
   },
 ];
 
