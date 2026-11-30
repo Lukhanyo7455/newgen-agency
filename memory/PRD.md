@@ -21,6 +21,9 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 6 (2026-11-30)
+- Removed mid-video "MR. WEB SOLUTIONS" title (≈40.1–41.65s) with a soft crossfade; showreel now 46.9s, src cache-busted (?v=2)
+
 ## Iteration 5 (2026-11-30)
 - Rebranded user's screen-recording ad: brand colour grade (charcoal/orange), sharpened Lanczos HD 1080x1400 @30fps, vignette + grain, NEWGEN logo watermark, removed third-party "MR Web Solutions" outro, new NEWGEN end card → /public/videos/newgen-showreel.mp4 (18.6MB) + poster
 - Home: cinematic Showreel section after hero (autoplays muted in view, play/pause toggle, scroll scale/parallax)
