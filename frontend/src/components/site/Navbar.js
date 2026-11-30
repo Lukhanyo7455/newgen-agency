@@ -5,6 +5,7 @@ import { Menu, X } from "lucide-react";
 import { NAV, wa } from "@/lib/site";
 import { Logo } from "./Brand";
 import { PrimaryBtn } from "./Buttons";
+import { SaleBar } from "./SaleBar";
 
 export const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -31,6 +32,7 @@ export const Navbar = () => {
         scrolled ? "border-b border-[#242424]/10 bg-[#F6F5F2]/80 backdrop-blur-xl" : "border-b border-transparent"
       }`}
     >
+      <SaleBar />
       <nav className="mx-auto flex h-[84px] max-w-[1400px] items-center justify-between px-5 sm:px-8 lg:px-12" aria-label="Main">
         <Link to="/" data-testid="nav-logo" aria-label="NEWGEN DESIGNS home" className="relative z-50">
           <Logo light={light || open} className="h-12 sm:h-14" />
@@ -76,7 +78,7 @@ export const Navbar = () => {
             animate={{ clipPath: "inset(0 0 0% 0)" }}
             exit={{ clipPath: "inset(0 0 100% 0)" }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="fixed inset-0 z-40 flex flex-col justify-between bg-[#242424] px-6 pb-10 pt-28 lg:hidden"
+            className="fixed inset-0 z-40 flex flex-col justify-between bg-[#242424] px-6 pb-10 pt-40 lg:hidden"
           >
             <ul className="space-y-2">
               {NAV.map((n, i) => (

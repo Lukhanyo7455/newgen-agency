@@ -8,7 +8,10 @@ export const wa = (text = "Hi NEWGEN DESIGNS, I'd like to get a quote.") =>
   `https://wa.me/${CONTACT.phoneIntl}?text=${encodeURIComponent(text)}`;
 
 export const SALE_PERCENT = 30;
+export const SALE_END_LABEL = "15 February 2027";
+export const SALE_ACTIVE = Date.now() <= new Date("2027-02-15T23:59:59+02:00").getTime();
 export const salePrice = (price) => {
+  if (!SALE_ACTIVE) return price;
   const n = Math.round(Number(price.replace(/[^\d]/g, "")) * (1 - SALE_PERCENT / 100));
   return `R${String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;
 };
@@ -26,29 +29,46 @@ export const SERVICES = [
     id: "web",
     title: "Website Design & Development",
     text: "Custom, mobile-first websites designed around your brand and built to load fast, rank well and turn visitors into enquiries.",
-    tags: ["Custom design", "Responsive build", "SEO foundations"],
-    span: "md:col-span-8 md:row-span-2",
-    dark: true,
+    points: ["Custom design to your brand", "Mobile-friendly and fast", "SEO foundations", "WhatsApp and enquiry forms"],
+    price: () => `From ${salePrice("R2,500")}`,
   },
   {
     id: "redesign",
     title: "Website Redesign",
-    text: "Give an outdated site a modern look, clearer structure and a smoother experience on every device.",
-    span: "md:col-span-4",
+    text: "Give an outdated website a modern look, a clearer structure and a smoother experience on every device.",
+    points: ["Modern look and layout", "Mobile-friendly rebuild", "Clearer structure for visitors"],
+    price: () => "Quote on request",
   },
   {
     id: "branding",
     title: "Branding & Graphic Design",
-    text: "Logos, colour systems and graphics that make your business instantly recognisable.",
-    span: "md:col-span-4",
+    text: "Logos, colours and graphics that make your business instantly recognisable.",
+    points: ["Logo design", "Colour palette and fonts", "Graphics for print and social"],
+    price: () => "Logo from R450",
   },
   {
     id: "npo",
     title: "Digital Solutions for NPOs",
-    text: "Purpose-built websites and content for non-profits, at a dedicated NPO rate, to tell your story and grow support.",
-    span: "md:col-span-12",
-    accent: true,
+    text: "Purpose-built websites for non-profits, at a dedicated NPO rate, to tell your story and grow support.",
+    points: ["Dedicated NPO rate", "Cause and impact storytelling", "Donate and volunteer calls-to-action"],
+    price: () => `From ${salePrice("R4,500")}`,
   },
+];
+
+export const COMPARE_ROWS = [
+  { label: "Pages", values: ["1 page", "Up to 5", "Up to 8", "Up to 5"] },
+  { label: "Mobile-friendly design", values: [true, true, true, true] },
+  { label: "WhatsApp & contact links", values: [true, true, true, true] },
+  { label: "Custom design to your brand", values: [false, true, true, true] },
+  { label: "Enquiry form", values: [false, true, true, false] },
+  { label: "SEO setup", values: ["Basic", "On-page", "On-page", "Basic"] },
+  { label: "Google Maps & business details", values: [false, true, true, false] },
+  { label: "Custom animations & sections", values: [false, false, true, false] },
+  { label: "Blog or gallery", values: [false, false, true, false] },
+  { label: "Cause storytelling & donate buttons", values: [false, false, false, true] },
+  { label: "Events or news page", values: [false, false, false, true] },
+  { label: "Priority support", values: [false, false, true, false] },
+  { label: "Monthly maintenance (hosting included)", values: ["R350", "R450", "On request", "R350"], sale: true },
 ];
 
 // Package inclusions are editable placeholders — confirm with NEWGEN DESIGNS.
@@ -141,11 +161,11 @@ export const FAQS = [
   },
   {
     q: "Is hosting included?",
-    a: "Yes. Hosting is included in the monthly maintenance fee: normally R350 per month for Launch and NPO websites and R450 per month for Business websites, currently 30% off at R245 and R315.",
+    a: "Yes. Hosting is included in the monthly maintenance fee: normally R350 per month for Launch and NPO websites and R450 per month for Business websites. During our festive sale (until 15 February 2027) these are R245 and R315.",
   },
   {
     q: "Do you offer special rates for non-profits?",
-    a: "Yes. Our NPO Website package is normally R4,500 (currently R3,150 with 30% off), with NPO maintenance normally R350 per month (currently R245).",
+    a: "Yes. Our NPO Website package is normally R4,500 and NPO maintenance R350 per month. During our festive sale (until 15 February 2027) they are R3,150 and R245.",
   },
 ];
 

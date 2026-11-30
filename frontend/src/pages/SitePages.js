@@ -4,6 +4,7 @@ import { Process } from "@/components/site/Process";
 import { Services } from "@/components/site/Services";
 import { Pricing } from "@/components/site/Pricing";
 import { Extras } from "@/components/site/Extras";
+import { Compare } from "@/components/site/Compare";
 import { Faq } from "@/components/site/Faq";
 import { Portfolio } from "@/components/site/Portfolio";
 import { Contact } from "@/components/site/Contact";
@@ -28,6 +29,7 @@ export const PricingPage = () => (
   <>
     <PageHeader title="Pricing" eyebrow="Pricing" lines={[{ text: "Clear prices." }, { text: "No surprises.", className: "text-[#FF751F]" }]} text="Website packages, monthly maintenance with hosting included, and simple add-ons." />
     <Pricing />
+    <Compare />
     <Extras />
     <Faq />
   </>

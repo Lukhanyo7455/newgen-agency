@@ -21,6 +21,13 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 7 (2026-11-30)
+- Services re-laid out: featured Website Design & Development row (branded mockup image + points + From price + CTA) and 3 equal cards (points, price line, Get a Quote) — on Home and Services page
+- Festive Season Sale 30% off until 15 Feb 2027: top sale bar (all pages), hero promo pill, pricing banner; auto-ends via SALE_ACTIVE date check in site.js
+- Hero device mockup now shows real NEWGEN site screenshots (site-desktop.webp / site-mobile.webp)
+- Package comparison table on Pricing page (COMPARE_ROWS in site.js)
+- Video: NEWGEN DESIGNS logo title scene (~1.8s, slow zoom) inserted where old name was; src ?v=3
+
 ## Iteration 6 (2026-11-30)
 - Removed mid-video "MR. WEB SOLUTIONS" title (≈40.1–41.65s) with a soft crossfade; showreel now 46.9s, src cache-busted (?v=2)
 

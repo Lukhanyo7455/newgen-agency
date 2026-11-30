@@ -47,7 +47,7 @@ const Home = () => {
     <>
       <Hero />
       <Showreel />
-      <Services mockup />
+      <Services />
       <Process />
     </>
   );

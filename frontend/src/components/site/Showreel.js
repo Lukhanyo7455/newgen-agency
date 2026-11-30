@@ -57,7 +57,7 @@ export const Showreel = () => {
               ref={video}
               data-testid="showreel-video"
               className="h-full w-full object-cover"
-              src="/videos/newgen-showreel.mp4?v=2"
+              src="/videos/newgen-showreel.mp4?v=3"
               poster="/videos/newgen-showreel-poster.jpg"
               muted
               loop

@@ -1,84 +1,110 @@
 import { motion } from "framer-motion";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Check } from "lucide-react";
 import { SERVICES, wa } from "@/lib/site";
 import { Eyebrow, MaskLines, Reveal } from "./Motion";
 import { PrimaryBtn } from "./Buttons";
 
-const Card = ({ s, i, mockup }) => {
-  const withImg = mockup && s.id === "web";
-  const tone = s.dark
-    ? "bg-[#242424] text-white"
-    : s.accent
-    ? "bg-[#FF751F] text-[#1a1a1a]"
-    : "bg-white text-[#242424]";
-  const body = s.dark ? "text-zinc-300" : s.accent ? "text-[#2a1a10]" : "text-[#545454]";
-  return (
-    <motion.a
-      href={wa(`Hi NEWGEN DESIGNS, I'm interested in ${s.title}.`)}
-      target="_blank"
-      rel="noopener noreferrer"
-      data-testid={`service-card-${s.id}`}
-      initial={{ opacity: 0, y: 40 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.12 }}
-      transition={{ duration: 0.9, delay: (i % 3) * 0.08, ease: [0.22, 1, 0.36, 1] }}
-      whileHover={{ y: -6 }}
-      className={`group relative flex min-h-[260px] flex-col justify-between overflow-hidden rounded-[1.75rem] border border-[#242424]/10 p-7 sm:p-9 ${tone} ${s.span}`}
-    >
-      {withImg && (
-        <div className="relative -mx-3 -mt-3 mb-8 aspect-[16/10] overflow-hidden rounded-[1.25rem] sm:-mx-5 sm:-mt-5" data-testid="web-design-mockup-image">
-          <img
-            src="/images/web-mockup.webp"
-            alt="NEWGEN DESIGNS website shown on a laptop and phone"
-            loading="lazy"
-            className="h-full w-full object-cover object-[50%_62%] transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
-          />
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#242424]/60 via-transparent to-transparent" />
-          <span className="absolute right-4 top-4 grid h-11 w-11 place-items-center rounded-full bg-[#242424]/70 text-white backdrop-blur transition-[transform,background-color] duration-500 group-hover:rotate-45 group-hover:bg-[#FF751F] group-hover:text-[#1a1a1a]">
-            <ArrowUpRight className="h-4 w-4" />
-          </span>
-        </div>
-      )}
-      {!withImg && (
-      <div className="relative flex items-start justify-end">
-        <span className={`grid h-11 w-11 place-items-center rounded-full border transition-[transform,background-color] duration-500 group-hover:rotate-45 ${s.dark ? "border-white/20 group-hover:bg-[#FF751F]" : s.accent ? "border-[#242424]/30 group-hover:bg-[#242424] group-hover:text-white" : "border-[#242424]/15 group-hover:bg-[#FF751F]"}`}>
-          <ArrowUpRight className="h-4 w-4" />
-        </span>
-      </div>
-      )}
-      <div className={`relative ${withImg ? "" : "mt-10"}`}>
-        <h3 className={`font-bold tracking-tight ${s.dark ? "text-3xl sm:text-4xl lg:text-5xl" : "text-xl sm:text-2xl"} max-w-xl`}>{s.title}</h3>
-        <p className={`mt-4 max-w-lg text-sm leading-relaxed sm:text-base ${body}`}>{s.text}</p>
-        {s.tags && (
-          <div className="mt-8 flex flex-wrap gap-2">
-            {s.tags.map((t) => (
-              <span key={t} className="rounded-full border border-white/15 px-4 py-1.5 font-mono text-[11px] uppercase tracking-wider text-zinc-300">{t}</span>
-            ))}
-          </div>
-        )}
-      </div>
-    </motion.a>
-  );
-};
+const EASE = [0.22, 1, 0.36, 1];
+const quote = (s) => wa(`Hi NEWGEN DESIGNS, I'd like a quote for ${s.title}.`);
 
-export const Services = ({ mockup = false }) => (
-  <section id="services" data-testid="services-section" className="bg-[#EDECE8] py-28 sm:py-36 lg:py-48">
-    <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
-      <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-        <div>
-          <Eyebrow>Services</Eyebrow>
-          <h2 className="mt-6 text-3xl font-bold leading-[1.1] tracking-tight text-[#242424] sm:text-4xl lg:text-5xl">
-            <MaskLines inView delay={0} lines={[{ text: "Everything your brand" }, { text: "needs to show up online." }]} />
-          </h2>
-        </div>
-        <Reveal className="max-w-sm">
-          <p className="text-base leading-relaxed text-[#4a4a4a]">Focused services, one studio. Pick what you need today and grow into the rest.</p>
-          <PrimaryBtn href="/pricing" testid="services-view-pricing-btn" className="mt-6">See pricing</PrimaryBtn>
-        </Reveal>
-      </div>
-      <div className="mt-20 grid auto-rows-[minmax(280px,auto)] grid-cols-1 gap-5 md:grid-cols-12 lg:gap-6">
-        {SERVICES.map((s, i) => <Card key={s.id} s={s} i={i} mockup={mockup} />)}
+const Points = ({ items, dark }) => (
+  <ul className="space-y-3">
+    {items.map((p) => (
+      <li key={p} className={`flex gap-3 text-sm sm:text-base ${dark ? "text-zinc-200" : "text-[#3a3a3a]"}`}>
+        <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#FF751F]" aria-hidden="true" />
+        {p}
+      </li>
+    ))}
+  </ul>
+);
+
+const QuoteLink = ({ s, dark }) => (
+  <a
+    href={quote(s)}
+    target="_blank"
+    rel="noopener noreferrer"
+    data-testid={`service-quote-${s.id}`}
+    className={`group/q inline-flex items-center gap-2 text-sm font-semibold transition-colors ${dark ? "text-white hover:text-[#FF751F]" : "text-[#242424] hover:text-[#C2500B]"}`}
+  >
+    Get a Quote
+    <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover/q:-translate-y-0.5 group-hover/q:translate-x-0.5" />
+  </a>
+);
+
+const Featured = ({ s }) => (
+  <motion.article
+    data-testid={`service-card-${s.id}`}
+    initial={{ opacity: 0, y: 40 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    viewport={{ once: true, amount: 0.12 }}
+    transition={{ duration: 0.9, ease: EASE }}
+    className="group grid overflow-hidden rounded-[2rem] bg-[#242424] text-white lg:grid-cols-2"
+  >
+    <div className="relative aspect-[16/11] overflow-hidden lg:aspect-auto lg:min-h-[480px]" data-testid="web-design-mockup-image">
+      <img
+        src="/images/web-mockup.webp"
+        alt="NEWGEN DESIGNS website shown on a laptop and phone"
+        loading="lazy"
+        className="absolute inset-0 h-full w-full object-cover object-[50%_62%] transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
+      />
+    </div>
+    <div className="flex flex-col justify-center p-8 sm:p-12 lg:p-14">
+      <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#FF9A5C]">Core service</p>
+      <h3 className="mt-4 text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{s.title}</h3>
+      <p className="mt-5 max-w-lg text-base leading-relaxed text-zinc-300">{s.text}</p>
+      <div className="mt-8"><Points items={s.points} dark /></div>
+      <div className="mt-10 flex flex-wrap items-center justify-between gap-6 border-t border-white/10 pt-8">
+        <p className="text-lg font-semibold" data-testid={`service-price-${s.id}`}>{s.price()}</p>
+        <PrimaryBtn href={quote(s)} external testid={`service-quote-${s.id}`}>Get a Quote</PrimaryBtn>
       </div>
     </div>
-  </section>
+  </motion.article>
 );
+
+const Card = ({ s, i }) => (
+  <motion.article
+    data-testid={`service-card-${s.id}`}
+    initial={{ opacity: 0, y: 40 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    viewport={{ once: true, amount: 0.12 }}
+    transition={{ duration: 0.9, delay: i * 0.1, ease: EASE }}
+    className="flex flex-col rounded-[1.75rem] border border-[#242424]/10 bg-white p-8 transition-[transform,box-shadow] duration-500 hover:-translate-y-1.5 hover:shadow-[0_30px_60px_-30px_rgba(36,36,36,0.35)] sm:p-10"
+  >
+    <span className="block h-1 w-10 rounded-full bg-[#FF751F]" aria-hidden="true" />
+    <h3 className="mt-7 text-xl font-bold tracking-tight text-[#242424] sm:text-2xl">{s.title}</h3>
+    <p className="mt-4 text-base leading-relaxed text-[#545454]">{s.text}</p>
+    <div className="mt-7 flex-1"><Points items={s.points} /></div>
+    <div className="mt-9 flex items-center justify-between gap-4 border-t border-[#242424]/10 pt-6">
+      <p className="text-base font-semibold text-[#242424]" data-testid={`service-price-${s.id}`}>{s.price()}</p>
+      <QuoteLink s={s} />
+    </div>
+  </motion.article>
+);
+
+export const Services = () => {
+  const [featured, ...rest] = SERVICES;
+  return (
+    <section id="services" data-testid="services-section" className="bg-[#EDECE8] py-28 sm:py-36 lg:py-48">
+      <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
+        <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <Eyebrow>Services</Eyebrow>
+            <h2 className="mt-6 text-3xl font-bold leading-[1.1] tracking-tight text-[#242424] sm:text-4xl lg:text-5xl">
+              <MaskLines inView delay={0} lines={[{ text: "Everything your brand" }, { text: "needs to show up online." }]} />
+            </h2>
+          </div>
+          <Reveal className="max-w-sm">
+            <p className="text-base leading-relaxed text-[#4a4a4a]">Four focused services, one studio. Pick what you need today and grow into the rest.</p>
+            <PrimaryBtn href="/pricing" testid="services-view-pricing-btn" className="mt-6">See pricing</PrimaryBtn>
+          </Reveal>
+        </div>
+        <div className="mt-20 space-y-6">
+          <Featured s={featured} />
+          <div className="grid gap-6 md:grid-cols-3">
+            {rest.map((s, i) => <Card key={s.id} s={s} i={i} />)}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
