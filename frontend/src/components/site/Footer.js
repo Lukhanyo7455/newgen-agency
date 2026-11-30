@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { CONTACT, NAV, wa } from "@/lib/site";
 import { PrimaryBtn } from "./Buttons";
 import { Logo } from "./Brand";
@@ -19,7 +20,7 @@ export const Footer = () => (
             <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400">Explore</p>
             <ul className="mt-5 space-y-3">
               {NAV.map((n) => (
-                <li key={n.id}><a href={`#${n.id}`} data-testid={`footer-link-${n.id}`} className="text-sm text-zinc-200 transition-colors hover:text-[#FF751F]">{n.label}</a></li>
+                <li key={n.id}><Link to={`/${n.id}`} data-testid={`footer-link-${n.id}`} className="text-sm text-zinc-200 transition-colors hover:text-[#FF751F]">{n.label}</Link></li>
               ))}
             </ul>
           </div>

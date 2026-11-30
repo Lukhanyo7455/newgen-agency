@@ -88,7 +88,7 @@ export const Pricing = () => {
           {active.data.map((p, i) => <PriceCard key={p.name} p={p} i={i} group={tab === "web" ? "website" : "maintenance"} />)}
         </div>
         <p className="mt-8 font-mono text-xs uppercase tracking-widest text-zinc-400">
-          {tab === "maintenance" ? "Monthly care plans · cancel or change anytime with notice" : "Once-off project fees · domain & hosting listed under additional services"}
+          {tab === "maintenance" ? "Monthly maintenance · hosting included" : "Once-off project fees · hosting included in monthly maintenance"}
         </p>
       </div>
     </section>

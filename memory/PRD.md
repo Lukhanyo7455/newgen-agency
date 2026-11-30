@@ -21,6 +21,13 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 3 (2026-11-30)
+- Removed marquee and AI services (service card, add-on, package inclusion)
+- Multi-page site with routes: / (Hero, Services, Process), /about, /services, /pricing (+ add-ons + FAQ), /portfolio, /contact (+ FAQ)
+- Final prices from owner: Maintenance Launch R350/m, Business R450/m, NPO R350/m (hosting included); Domain setup from R150; Business email R99; Logo from R450; Extra pages from R139
+- FAQ: timelines (Launch ~1 week, NPO 1–2 weeks, Business Plus 2 weeks–1 month), 50% deposit then design preview before build, client-provided materials, hosting, NPO rates
+- Open: Business Plus maintenance price, Business website timeline, Google Business Profile & content update prices (shown "On request")
+
 ## Iteration 2 (2026-11-30)
 - Real logo (transparent light/dark versions in /public/images) in navbar + footer
 - Removed all numbering; removed social media service everywhere

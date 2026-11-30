@@ -56,7 +56,7 @@ export const Services = () => (
         </div>
         <Reveal className="max-w-sm">
           <p className="text-base leading-relaxed text-[#4a4a4a]">Focused services, one studio. Pick what you need today and grow into the rest.</p>
-          <PrimaryBtn href="#pricing" testid="services-view-pricing-btn" className="mt-6">See pricing</PrimaryBtn>
+          <PrimaryBtn href="/pricing" testid="services-view-pricing-btn" className="mt-6">See pricing</PrimaryBtn>
         </Reveal>
       </div>
       <div className="mt-20 grid auto-rows-[minmax(280px,auto)] grid-cols-1 gap-5 md:grid-cols-12 lg:gap-6">

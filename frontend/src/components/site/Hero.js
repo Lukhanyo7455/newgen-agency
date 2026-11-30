@@ -64,7 +64,7 @@ export const Hero = () => {
             transition={{ delay: 0.9, duration: 0.9 }}
             className="mt-10 flex flex-wrap items-center gap-4"
           >
-            <PrimaryBtn href="#contact" testid="hero-start-project-btn">Start Your Project</PrimaryBtn>
+            <PrimaryBtn href="/contact" testid="hero-start-project-btn">Start Your Project</PrimaryBtn>
             <GhostBtn href={wa()} external light testid="hero-get-quote-btn">Get a Quote</GhostBtn>
           </motion.div>
         </div>

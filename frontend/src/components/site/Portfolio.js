@@ -23,7 +23,7 @@ export const Portfolio = () => (
             We're just getting started, and our first case studies will be showcased here. Want your business to be one of them?
           </p>
           <div className="mt-10 flex justify-center">
-            <PrimaryBtn href="#contact" testid="portfolio-start-project-btn">Start Your Project</PrimaryBtn>
+            <PrimaryBtn href="/contact" testid="portfolio-start-project-btn">Start Your Project</PrimaryBtn>
           </div>
         </Reveal>
       </div>

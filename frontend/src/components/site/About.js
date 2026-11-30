@@ -41,7 +41,7 @@ export const About = () => {
               </p>
             </Reveal>
             <Reveal delay={0.25} className="mt-10">
-              <GhostBtn href="#services" testid="about-explore-services-btn">Explore our services</GhostBtn>
+              <GhostBtn href="/services" testid="about-explore-services-btn">Explore our services</GhostBtn>
             </Reveal>
           </div>
 

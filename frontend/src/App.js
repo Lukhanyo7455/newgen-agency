@@ -1,54 +1,76 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
+import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 import "@/App.css";
 import { Navbar } from "@/components/site/Navbar";
 import { Hero } from "@/components/site/Hero";
-import { Marquee } from "@/components/site/Marquee";
-import { About } from "@/components/site/About";
 import { Services } from "@/components/site/Services";
-import { Pricing } from "@/components/site/Pricing";
 import { Process } from "@/components/site/Process";
-import { Extras } from "@/components/site/Extras";
-import { Portfolio } from "@/components/site/Portfolio";
-import { Contact } from "@/components/site/Contact";
 import { Footer } from "@/components/site/Footer";
+import { AboutPage, ServicesPage, PricingPage, PortfolioPage, ContactPage } from "@/pages/SitePages";
 
-function App() {
+const SmoothScroll = () => {
+  const lenis = useRef(null);
+  const { pathname } = useLocation();
+
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
-    const lenis = new Lenis({ lerp: 0.09, anchors: { offset: -72 } });
+    lenis.current = new Lenis({ lerp: 0.09 });
     let id;
     const raf = (t) => {
-      lenis.raf(t);
+      lenis.current.raf(t);
       id = requestAnimationFrame(raf);
     };
     id = requestAnimationFrame(raf);
     return () => {
       cancelAnimationFrame(id);
-      lenis.destroy();
+      lenis.current.destroy();
     };
   }, []);
 
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    lenis.current?.scrollTo(0, { immediate: true });
+  }, [pathname]);
+
+  return null;
+};
+
+const Home = () => {
+  useEffect(() => {
+    document.title = "NEWGEN DESIGNS | Web Design, Branding & Maintenance — South Africa";
+  }, []);
   return (
-    <div className="App">
+    <>
+      <Hero />
+      <Services />
+      <Process />
+    </>
+  );
+};
+
+function App() {
+  return (
+    <BrowserRouter>
+      <SmoothScroll />
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-[#FF751F] focus:px-4 focus:py-2 focus:text-[#1a1a1a]">
         Skip to content
       </a>
       <Navbar />
       <main id="main">
-        <Hero />
-        <Marquee />
-        <About />
-        <Services />
-        <Process />
-        <Pricing />
-        <Extras />
-        <Portfolio />
-        <Contact />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/services" element={<ServicesPage />} />
+          <Route path="/pricing" element={<PricingPage />} />
+          <Route path="/portfolio" element={<PortfolioPage />} />
+          <Route path="/contact" element={<ContactPage />} />
+          <Route path="*" element={<Home />} />
+        </Routes>
       </main>
       <Footer />
-    </div>
+    </BrowserRouter>
   );
 }
 
