@@ -76,7 +76,6 @@ export const Pricing = () => {
             <p className="mt-6 max-w-lg text-base leading-relaxed text-zinc-300">Clear starting prices in Rand. Tell us what you need and we'll send a quote tailored to your goals.</p>
             {SALE_ACTIVE && (
               <p className="mt-6 inline-flex items-center gap-3 rounded-full border border-[#FF751F]/50 bg-[#FF751F]/10 px-5 py-2.5 text-sm font-semibold text-white" data-testid="pricing-sale-banner">
-                <span className="h-2 w-2 rounded-full bg-[#FF751F]" />
                 Festive Season Sale: {SALE_PERCENT}% off all packages until {SALE_END_LABEL}
               </p>
             )}

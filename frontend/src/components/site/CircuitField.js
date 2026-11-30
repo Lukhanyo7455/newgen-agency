@@ -44,16 +44,6 @@ export const CircuitField = ({ className = "" }) => (
           animate={{ pathLength: 1 }}
           transition={{ duration: 0.8, delay: 1.6 + i * 0.08 }}
         />
-        <motion.circle
-          cx={n.x}
-          cy={n.y - n.up}
-          r="4"
-          fill={i % 2 ? "#fff" : "#FF751F"}
-          initial={{ scale: 0 }}
-          animate={{ scale: [0, 1.4, 1] }}
-          transition={{ duration: 0.6, delay: 2.2 + i * 0.08 }}
-        />
-        <circle cx={n.x} cy={n.y - n.up} r="4" fill="none" stroke="#FF751F" className="ng-pulse" style={{ animationDelay: `${i * 0.7}s` }} />
       </g>
     ))}
   </svg>

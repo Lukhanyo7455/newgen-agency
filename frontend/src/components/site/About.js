@@ -67,7 +67,7 @@ export const About = () => {
         <div className="mt-20 grid gap-px overflow-hidden rounded-3xl border border-[#242424]/10 bg-[#242424]/10 sm:grid-cols-2 lg:mt-28 lg:grid-cols-4">
           {PILLARS.map((p, i) => (
             <Reveal key={p.t} delay={i * 0.08} className="group bg-[#F6F5F2] p-7 transition-colors duration-500 hover:bg-white sm:p-8">
-              <span className="block h-1.5 w-1.5 rounded-full bg-[#FF751F]" />
+              <span className="block h-px w-10 bg-[#242424]/25" />
               <h3 className="mt-6 text-lg font-semibold text-[#242424]">{p.t}</h3>
               <p className="mt-2 text-sm leading-relaxed text-[#545454]">{p.d}</p>
             </Reveal>

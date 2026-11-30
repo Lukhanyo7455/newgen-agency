@@ -30,8 +30,16 @@ const PROJECTS = [
   },
 ];
 
-const Tag = ({ children }) => (
-  <span className="rounded-full border border-[#242424]/15 px-3 py-1 text-xs font-medium text-[#3a3a3a]">{children}</span>
+const Tag = ({ children, live }) => (
+  <span className="inline-flex items-center gap-2 rounded-full border border-[#242424]/15 px-3 py-1 text-xs font-medium text-[#3a3a3a]">
+    {live && (
+      <span className="relative flex h-2 w-2" aria-hidden="true">
+        <span className="ng-ping absolute inset-0 rounded-full bg-[#22C55E]" />
+        <span className="relative h-2 w-2 rounded-full bg-[#16A34A]" />
+      </span>
+    )}
+    {children}
+  </span>
 );
 
 const SiteCover = ({ p }) => (
@@ -39,7 +47,7 @@ const SiteCover = ({ p }) => (
     <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[#FF751F]/20 blur-3xl" />
     <div className="relative translate-y-2 overflow-hidden rounded-t-xl border border-white/10 bg-[#1b1b1b] shadow-[0_30px_80px_-20px_rgba(0,0,0,0.7)] transition-transform duration-700 ease-out group-hover:translate-y-0">
       <div className="flex items-center gap-1.5 border-b border-white/10 px-3 py-2.5">
-        <span className="h-2 w-2 rounded-full bg-[#FF751F]" />
+        <span className="h-2 w-2 rounded-full bg-white/25" />
         <span className="h-2 w-2 rounded-full bg-white/25" />
         <span className="h-2 w-2 rounded-full bg-white/25" />
         <span className="ml-2 truncate rounded bg-white/5 px-2.5 py-0.5 font-mono text-[11px] text-white/70">{p.label}</span>
@@ -63,7 +71,7 @@ const SiteCard = ({ p, i }) => (
   >
     <SiteCover p={p} />
     <div className="flex flex-1 flex-col p-7 sm:p-9">
-      <div className="flex flex-wrap gap-2"><Tag>{p.type}</Tag><Tag>Live website</Tag></div>
+      <div className="flex flex-wrap gap-2"><Tag>{p.type}</Tag><Tag live>Live website</Tag></div>
       <h3 className="mt-5 text-2xl font-bold tracking-tight text-[#242424]">{p.name}</h3>
       <p className="mt-3 flex-1 text-base leading-relaxed text-[#545454]">{p.text}</p>
       <span className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#242424] transition-colors group-hover:text-[#C2500B]">

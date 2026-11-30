@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { Pause, Play, Volume2, VolumeX } from "lucide-react";
+import { Pause, Play } from "lucide-react";
 import { Eyebrow, MaskLines, Reveal } from "./Motion";
 import { PrimaryBtn } from "./Buttons";
 
@@ -9,7 +9,6 @@ export const Showreel = () => {
   const video = useRef(null);
   const audio = useRef(null);
   const [playing, setPlaying] = useState(false);
-  const [sound, setSound] = useState(false);
   const { scrollYProgress } = useScroll({ target: section, offset: ["start end", "end start"] });
   const scale = useTransform(scrollYProgress, [0, 0.45], [0.88, 1]);
   const y = useTransform(scrollYProgress, [0, 1], ["6%", "-6%"]);
@@ -28,6 +27,19 @@ export const Showreel = () => {
     return () => io.disconnect();
   }, []);
 
+  useEffect(() => {
+    const unlock = () => {
+      const v = video.current;
+      const a = audio.current;
+      if (!a || !v || v.paused || !a.paused) return;
+      a.currentTime = v.currentTime % (a.duration || 48);
+      a.play().catch(() => {});
+    };
+    const events = ["pointerdown", "keydown", "touchend"];
+    events.forEach((e) => window.addEventListener(e, unlock, { passive: true }));
+    return () => events.forEach((e) => window.removeEventListener(e, unlock));
+  }, []);
+
   const syncAudio = () => {
     const v = video.current;
     const a = audio.current;
@@ -37,10 +49,8 @@ export const Showreel = () => {
 
   const onVideoPlay = () => {
     setPlaying(true);
-    if (sound) {
-      syncAudio();
-      audio.current.play().catch(() => {});
-    }
+    syncAudio();
+    audio.current?.play().catch(() => {});
   };
 
   const onVideoPause = () => {
@@ -51,21 +61,7 @@ export const Showreel = () => {
   const onTime = () => {
     const v = video.current;
     const a = audio.current;
-    if (sound && a && !a.paused && Math.abs(a.currentTime - v.currentTime) > 0.35) syncAudio();
-  };
-
-  const toggleSound = () => {
-    const a = audio.current;
-    if (sound) {
-      a.pause();
-      setSound(false);
-      return;
-    }
-    setSound(true);
-    a.volume = 0.8;
-    syncAudio();
-    if (video.current.paused) video.current.play().catch(() => {});
-    a.play().catch(() => setSound(false));
+    if (a && !a.paused && Math.abs(a.currentTime - v.currentTime) > 0.35) syncAudio();
   };
 
   const toggle = () => {
@@ -110,7 +106,7 @@ export const Showreel = () => {
               onPause={onVideoPause}
               onTimeUpdate={onTime}
             />
-            <audio ref={audio} src="/videos/showreel-music.m4a" loop preload="none" data-testid="showreel-audio" />
+            <audio ref={audio} src="/videos/showreel-music.m4a" loop preload="auto" data-testid="showreel-audio" />
             <div className="pointer-events-none absolute inset-0 rounded-[2rem] ring-1 ring-inset ring-white/10" />
             <button
               type="button"
@@ -120,22 +116,6 @@ export const Showreel = () => {
               className="absolute bottom-4 right-4 grid h-11 w-11 place-items-center rounded-full bg-[#242424]/70 text-white backdrop-blur transition-colors duration-300 hover:bg-[#FF751F] hover:text-[#1a1a1a]"
             >
               {playing ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4" />}
-            </button>
-            <button
-              type="button"
-              onClick={toggleSound}
-              data-testid="showreel-sound-toggle"
-              aria-pressed={sound}
-              aria-label={sound ? "Turn sound off" : "Turn sound on"}
-              className={`absolute bottom-4 left-4 inline-flex h-11 items-center gap-2 rounded-full px-4 text-sm font-semibold backdrop-blur transition-colors duration-300 ${sound ? "bg-[#FF751F] text-[#1a1a1a]" : "bg-[#242424]/70 text-white hover:bg-[#FF751F] hover:text-[#1a1a1a]"}`}
-            >
-              {sound ? <Volume2 className="h-4 w-4" /> : <VolumeX className="h-4 w-4" />}
-              {sound ? "Sound on" : "Sound off"}
-              {sound && (
-                <span className="ml-1 flex h-3 items-end gap-0.5" aria-hidden="true">
-                  {[0, 1, 2].map((i) => <span key={i} className="ng-eq w-0.5 rounded-full bg-[#1a1a1a]" style={{ animationDelay: `${i * 0.15}s` }} />)}
-                </span>
-              )}
             </button>
           </div>
           <span className="absolute -right-3 -top-3 h-12 w-12 border-r-2 border-t-2 border-[#FF751F]" />

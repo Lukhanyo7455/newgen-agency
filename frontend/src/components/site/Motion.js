@@ -39,8 +39,7 @@ export const MaskLines = ({ lines, className = "", delay = 0.2, inView = false }
 );
 
 export const Eyebrow = ({ children, light = false }) => (
-  <p className={`flex items-center gap-3 font-mono text-xs font-medium uppercase tracking-[0.25em] ${light ? "text-[#FF9A5C]" : "text-[#C2500B]"}`}>
-    <span className="inline-block h-1.5 w-1.5 rounded-full bg-[#FF751F]" />
+  <p className={`font-mono text-xs font-medium uppercase tracking-[0.25em] ${light ? "text-[#FF9A5C]" : "text-[#C2500B]"}`}>
     {children}
   </p>
 );
