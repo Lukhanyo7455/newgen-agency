@@ -53,6 +53,16 @@
   to { transform: translateX(100%); }
 }
 
+.ng-snow {
+  animation: ng-snow 4s linear infinite;
+  opacity: 0;
+}
+@keyframes ng-snow {
+  0% { transform: translateY(-6px); opacity: 0; }
+  20% { opacity: 0.9; }
+  100% { transform: translateY(40px) translateX(6px); opacity: 0; }
+}
+
 .ng-eq {
   height: 100%;
   animation: ng-eq 0.9s ease-in-out infinite;

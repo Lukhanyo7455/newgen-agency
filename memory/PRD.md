@@ -21,6 +21,10 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 13 (2026-11-30)
+- Subtle Christmas touches on festive specials only: falling snow + snowflake in sale bar, gift icon in hero sale pill, snowflake on pricing sale banner and -30% badges
+- Desktop menu links right-aligned next to Get a Quote
+
 ## Iteration 12 (2026-11-30)
 - Removed orange dots site-wide (eyebrow dots, hero circuit node dots/pulses, pricing banner dot, about pillar dots, orange browser-chrome dots); hero mockup screenshots retaken (?v=2)
 - Portfolio "Live website" tags have a pulsing green dot

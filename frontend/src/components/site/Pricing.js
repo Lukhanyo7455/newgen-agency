@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Check } from "lucide-react";
+import { Check, Snowflake } from "lucide-react";
 import { WEB_PACKAGES, MAINTENANCE_PACKAGES, wa, salePrice, SALE_PERCENT, SALE_ACTIVE, SALE_END_LABEL } from "@/lib/site";
 import { Eyebrow, MaskLines } from "./Motion";
 
@@ -30,7 +30,7 @@ const PriceCard = ({ p, i, group }) => {
       {SALE_ACTIVE ? (
         <div className="mt-8 flex items-center gap-3">
           <span className={`text-lg font-semibold line-through decoration-2 ${f ? "text-[#2a1a10]/70 decoration-[#242424]" : "text-zinc-400 decoration-[#FF751F]"}`} data-testid={`pricing-was-${slug}`}>{p.price}</span>
-          <span className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${f ? "bg-[#242424] text-white" : "bg-[#FF751F] text-[#1a1a1a]"}`}>-{SALE_PERCENT}%</span>
+          <span className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-bold ${f ? "bg-[#242424] text-white" : "bg-[#FF751F] text-[#1a1a1a]"}`}><Snowflake className="h-3 w-3" aria-hidden="true" />-{SALE_PERCENT}%</span>
         </div>
       ) : <div className="mt-8" />}
       <p className="mt-1 flex items-baseline gap-2">
@@ -76,6 +76,7 @@ export const Pricing = () => {
             <p className="mt-6 max-w-lg text-base leading-relaxed text-zinc-300">Clear starting prices in Rand. Tell us what you need and we'll send a quote tailored to your goals.</p>
             {SALE_ACTIVE && (
               <p className="mt-6 inline-flex items-center gap-3 rounded-full border border-[#FF751F]/50 bg-[#FF751F]/10 px-5 py-2.5 text-sm font-semibold text-white" data-testid="pricing-sale-banner">
+                <Snowflake className="h-4 w-4 text-[#FF9A5C]" aria-hidden="true" />
                 Festive Season Sale: {SALE_PERCENT}% off all packages until {SALE_END_LABEL}
               </p>
             )}
