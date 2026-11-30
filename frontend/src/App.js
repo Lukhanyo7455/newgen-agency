@@ -7,6 +7,7 @@ import { Navbar } from "@/components/site/Navbar";
 import { Hero } from "@/components/site/Hero";
 import { Services } from "@/components/site/Services";
 import { Process } from "@/components/site/Process";
+import { Showreel } from "@/components/site/Showreel";
 import { Footer } from "@/components/site/Footer";
 import { WhatsAppFloat } from "@/components/site/WhatsAppFloat";
 import { AboutPage, ServicesPage, PricingPage, PortfolioPage, ContactPage } from "@/pages/SitePages";
@@ -45,6 +46,7 @@ const Home = () => {
   return (
     <>
       <Hero />
+      <Showreel />
       <Services mockup />
       <Process />
     </>

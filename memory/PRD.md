@@ -21,6 +21,11 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 5 (2026-11-30)
+- Rebranded user's screen-recording ad: brand colour grade (charcoal/orange), sharpened Lanczos HD 1080x1400 @30fps, vignette + grain, NEWGEN logo watermark, removed third-party "MR Web Solutions" outro, new NEWGEN end card → /public/videos/newgen-showreel.mp4 (18.6MB) + poster
+- Home: cinematic Showreel section after hero (autoplays muted in view, play/pause toggle, scroll scale/parallax)
+- Limit: burned-in words in the video can't be replaced; 8K not used (load speed)
+
 ## Iteration 4 (2026-11-30)
 - Rebranded user's laptop/phone mockup to NEWGEN colours (AI edit; removed Omnix logo + rating stats) → /public/images/web-mockup.webp, shown on Home in the Website Design & Development card
 - 30% sale on all website + maintenance packages (SALE_PERCENT in site.js; was/now prices, badge, sale banner, WhatsApp messages, FAQ, contact options)
