@@ -1,0 +1,27 @@
+# NEWGEN DESIGNS — PRD
+
+## Original problem statement
+Redesign the existing NEWGEN DESIGNS website into a premium, modern digital agency website. Charcoal/dark grey (#242424, #545454), off-white backgrounds, orange accents (#FF751F). Headline "Your Vision. Our Digital Expertise." + supporting text. Services: Website design & development, Website redesign, Branding & graphic design, Social media management, Digital solutions for NPOs, AI-assisted special features. Pricing: Launch R2,500, Business R5,500, Business Plus R8,500, NPO Website R4,500; Social: Starter R1,500/m, Growth R2,500/m, Professional R4,000/m; separate additional services & maintenance section. Structure: Home, About, Services, Pricing, Portfolio, Contact (WhatsApp, enquiry form, contact details). High-end creative tech agency feel, "Get a Quote" and "Start Your Project" CTAs throughout, no generic template, mobile responsive, fast, SEO, accessible. Don't invent testimonials/clients/projects. Font Poppins; colours from the attached logo.
+
+User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyelwalukhanyo@gmail.com; enquiry form sends straight to WhatsApp; Portfolio = "Projects coming soon" panel.
+
+## Architecture
+- Frontend-only React single-page site (CRA + Tailwind + framer-motion + lenis). No backend used.
+- Content/data: /app/frontend/src/lib/site.js (contact, services, packages, extras)
+- Components: /app/frontend/src/components/site/*
+- Logo served from public asset URL; favicon.svg custom hex mark; about photo saved locally /public/images/studio.jpg
+
+## Implemented (2026-11-30)
+- Dark kinetic hero: masked line reveal, animated hex circuit field (from logo), 3D mouse-tilt device mockup, scroll parallax
+- Slow editorial marquee, About with parallax clipped photo + 4 principles
+- 12-col services bento (6 services), each opens WhatsApp prefilled
+- Pricing tabs (website / social), featured cards, Get a Quote → WhatsApp with package prefilled
+- Additional services & maintenance list (priced on quote)
+- Portfolio coming-soon panel
+- Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
+- SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
+
+## Backlog
+- P0: Confirm package inclusions (placeholders written in site.js) and add-on prices
+- P1: Real portfolio case studies once available; sitemap.xml once domain is known; OG share image
+- P2: Process/how-we-work section, FAQ section

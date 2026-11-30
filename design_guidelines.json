@@ -1,0 +1,303 @@
+{
+  "project_name": "NEWGEN DESIGNS - Creative Digital Agency",
+  "archetype": "The Swiss & High-Contrast meets Performance Precision (#242424 Deep Charcoal, #545454 Slate Neutral, Off-white #FAFAFA, Vibrant Kinetic Orange #FF751F)",
+  "design_philosophy": "Awwwards-tier digital agency portfolio with asymmetric Tetris bento grids, kinetic line reveals, tactile interactive elements, and zero generic template slop. We balance raw technical authority with crisp typography, real-world pricing clarity (ZAR currency), and friction-free direct-to-WhatsApp client acquisition.",
+  "font_system": {
+    "primary_font": "Poppins, sans-serif",
+    "headline_weights": "font-bold (700) and font-extrabold (800) with tight tracking (tracking-tight)",
+    "body_weights": "font-normal (400) and font-medium (500) with relaxed leading (leading-relaxed)",
+    "mono_accent_font": "JetBrains Mono, monospace for code snippets, circuit coordinate stamps, and pricing breakdown badges",
+    "hierarchy": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[#242424]",
+      "section_subtitle": "text-base sm:text-lg text-[#545454] max-w-2xl leading-relaxed",
+      "card_h3": "text-xl sm:text-2xl font-bold text-[#242424]",
+      "card_body": "text-sm sm:text-base text-[#545454] leading-relaxed",
+      "eyebrow_badge": "text-xs font-semibold uppercase tracking-[0.2em] text-[#FF751F]"
+    }
+  },
+  "color_palette": {
+    "brand_deep_charcoal": "#242424",
+    "brand_slate_grey": "#545454",
+    "brand_orange_accent": "#FF751F",
+    "brand_orange_hover": "#E6610D",
+    "brand_orange_tint": "rgba(255, 117, 31, 0.08)",
+    "background_off_white": "#F8F9FA",
+    "background_pure_white": "#FFFFFF",
+    "background_charcoal_dark": "#181818",
+    "border_subtle": "rgba(36, 36, 36, 0.10)",
+    "border_dark_subtle": "rgba(255, 255, 255, 0.12)",
+    "rules": [
+      "No generic 50% opacity overlays; image elements must breathe.",
+      "Never use full-screen purple/blue SaaS gradients.",
+      "Keep orange #FF751F as the kinetic trigger (CTAs, badge accents, circuit terminal nodes, pricing highlights), never overusing it on massive background slabs.",
+      "Strict WCAG AA contrast on all interactive elements (minimum 4.5:1 ratio)."
+    ]
+  },
+  "brand_identity_and_assets": {
+    "agency_name": "NEWGEN DESIGNS",
+    "headline": "Your Vision. Our Digital Expertise.",
+    "subheadline": "We design and develop modern digital experiences that help businesses build their online presence, connect with customers and grow.",
+    "logo_spec": {
+      "style": "Dark slate square backdrop (#545454/#242424), crisp white 'NEW', fiery orange 'GEN', spaced uppercase 'DESIGNS', and SVG animated circuit line network with orange dot terminals and hexagon geometry."
+    },
+    "contact_info": {
+      "whatsapp_number": "0754660909",
+      "whatsapp_international": "+27754660909",
+      "email": "mdunyelwalukhanyo@gmail.com",
+      "location": "South Africa"
+    }
+  },
+  "imagery": {
+    "hero_studio_workplace": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwzfHxkZXNpZ25lciUyMHdvcmtwbGFjZSUyMG1vZGVybiUyMGxhcHRvcCUyMHNldHVwfGVufDB8fHx8MTc5NjA1MDg1Nnww&ixlib=rb-4.1.0&q=85",
+    "creative_team_collab": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBjcmVhdGl2ZSUyMGFnZW5jeSUyMHRlYW0lMjB3b3JraW5nfGVufDB8fHx8MTc5NjA1MDg1NXww&ixlib=rb-4.1.0&q=85",
+    "minimal_clean_workspace": "https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHw0fHxkZXNpZ25lciUyMHdvcmtwbGFjZSUyMG1vZGVybiUyMGxhcHRvcCUyMHNldHVwfGVufDB8fHx8MTc5NjA1MDg1Nnww&ixlib=rb-4.1.0&q=85"
+  },
+  "page_sections_and_layouts": [
+    {
+      "section_id": "navbar",
+      "component": "Navbar.js",
+      "description": "Sticky luxury crystal glass header (backdrop-blur-xl bg-white/80 border-b border-[#242424]/10), responsive desktop links (About, Services, Pricing, Additional Services, Portfolio, Contact), brand logo with circuit node badge, and dynamic 'Start Your Project' CTA button with WhatsApp icon."
+    },
+    {
+      "section_id": "hero",
+      "component": "Hero.js",
+      "layout_mode": "Asymmetric split with kinetic interactive SVG circuit matrix & floating device showcase",
+      "headline": "Your Vision. Our Digital Expertise.",
+      "supporting_text": "We design and develop modern digital experiences that help businesses build their online presence, connect with customers and grow.",
+      "ctas": [
+        {"label": "Start Your Project", "target": "#contact", "variant": "primary_orange"},
+        {"label": "Explore Packages", "target": "#pricing", "variant": "outline_charcoal"}
+      ],
+      "visual_details": "Interactive canvas or SVG hexagon circuit network with animated pulse pulses matching the logo, status badge 'Accepting New Projects — Q1/Q2 2026', and micro-metrics (e.g. 100% Custom Tailored, Zero Bloatware, Rapid Turnaround)."
+    },
+    {
+      "section_id": "editorial_ribbon",
+      "component": "MarqueeTicker.js",
+      "description": "Slow, refined kinetic typography ribbon running across off-white backdrop featuring core agency specializations: 'WEBSITE DESIGN & DEVELOPMENT • BRAND IDENTITY • NPO DIGITAL PLATFORMS • SOCIAL MEDIA STRATEGY • AI SPECIAL FEATURES • RAPID DEPLOYMENT • HIGH-CONVERSION UX'."
+    },
+    {
+      "section_id": "about",
+      "component": "AboutStudio.js",
+      "layout": "2-column asymmetric layout with studio ethos, South Africa digital landscape positioning, real agency imagery, and 4 pillars: Speed & Precision, Human-First UX, Accessible Engineering, and Direct Accountability."
+    },
+    {
+      "section_id": "services",
+      "component": "ServicesBento.js",
+      "layout_mode": "Tetris Bento Grid (Mode A) with 6 distinct cards",
+      "services_list": [
+        {
+          "id": "web-design",
+          "span": "col-span-1 md:col-span-8 row-span-2",
+          "title": "Website Design & Development",
+          "description": "Bespoke, blazingly fast websites crafted with modern front-end frameworks, mobile-first responsiveness, search engine optimization, and seamless conversion funnels.",
+          "tag": "Flagship Service",
+          "features": ["Custom code architecture", "SEO & performance audit 95+", "Responsive across mobile/tablet/desktop", "Integrated CMS & analytics"]
+        },
+        {
+          "id": "web-redesign",
+          "span": "col-span-1 md:col-span-4 row-span-1",
+          "title": "Website Redesign",
+          "description": "Transform outdated interfaces into high-converting digital products with refreshed brand systems, improved accessibility, and streamlined user journeys.",
+          "tag": "Modernization",
+          "features": ["UX friction audit", "Visual & brand uplift", "Zero downtime migration"]
+        },
+        {
+          "id": "branding",
+          "span": "col-span-1 md:col-span-4 row-span-1",
+          "title": "Branding & Graphic Design",
+          "description": "Distinctive visual identities, vector logos, typography guides, and marketing collaterals that command respect and resonate deeply with your audience.",
+          "tag": "Brand Identity",
+          "features": ["Logo suites & typography", "Design systems & style guides", "Print & digital marketing collateral"]
+        },
+        {
+          "id": "social-media",
+          "span": "col-span-1 md:col-span-6 row-span-1",
+          "title": "Social Media Management",
+          "description": "Strategic content production, audience engagement, editorial calendars, and monthly reporting that turn casual viewers into loyal customers.",
+          "tag": "Growth & Reach",
+          "features": ["Content creation & copy", "Audience curation & DM handling", "Data-backed monthly analytics"]
+        },
+        {
+          "id": "npo-solutions",
+          "span": "col-span-1 md:col-span-6 row-span-1",
+          "title": "Digital Solutions for NPOs",
+          "description": "Mission-driven digital hubs for non-profit organizations featuring donation portal setup, volunteer registration pipelines, and transparent impact storytelling at non-profit-accessible rates.",
+          "tag": "Community Impact",
+          "features": ["Donation system wiring", "Volunteer management pipelines", "Subsidized non-profit rates"]
+        },
+        {
+          "id": "ai-features",
+          "span": "col-span-1 md:col-span-12 row-span-1",
+          "title": "Artificial Intelligence Assisted Special Features",
+          "description": "Smart automation workflows, AI-assisted lead capture widgets, automated FAQ bots, and intelligent content recommendation engines built directly into your digital platforms.",
+          "tag": "Next-Gen Edge",
+          "features": ["Automated FAQ knowledge assistants", "Smart lead qualification logic", "Custom AI copy & workflow pipelines"]
+        }
+      ]
+    },
+    {
+      "section_id": "pricing",
+      "component": "PricingSection.js",
+      "description": "High-impact interactive pricing suite with two primary tabs: 'Website Packages' and 'Social Media Management', plus currency badge (ZAR South African Rand). Each card features a direct 'Select Package' trigger wiring straight to WhatsApp with the package pre-filled.",
+      "website_packages": [
+        {
+          "name": "Launch",
+          "price": "R2,500",
+          "period": "once-off",
+          "description": "Ideal for startups, personal brands, and small businesses seeking an immediate, professional web presence.",
+          "features": [
+            "1–3 Modern Responsive Pages",
+            "Mobile-Optimized Experience",
+            "Contact Form & WhatsApp Integration",
+            "Basic SEO Foundation",
+            "Fast 7-Day Turnaround"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Business",
+          "price": "R5,500",
+          "period": "once-off",
+          "description": "Comprehensive digital solution engineered for established companies ready to capture leads and outshine competitors.",
+          "features": [
+            "Up to 6 Bespoke Pages",
+            "Custom UI/UX & Interactive Elements",
+            "Advanced SEO & Speed Optimization",
+            "Social Media & Google Maps Setup",
+            "CMS Training & 30-Day Support",
+            "Speed Guarantee (< 1.5s Load)"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Business Plus",
+          "price": "R8,500",
+          "period": "once-off",
+          "description": "Flagship digital experience with customized client workflows, advanced interactions, and full analytics infrastructure.",
+          "features": [
+            "Up to 10 Custom Dynamic Pages",
+            "AI-Assisted Special Features / Chat Integration",
+            "Custom Lead Pipelines & Form Workflows",
+            "Premium Motion & Interactive Polish",
+            "Complete Brand System Integration",
+            "60-Day Priority Maintenance Included"
+          ],
+          "popular": false
+        },
+        {
+          "name": "NPO Website",
+          "price": "R4,500",
+          "period": "once-off special rate",
+          "description": "Special subsidized package tailored for non-profit organizations, charities, community initiatives, and foundations.",
+          "features": [
+            "Impact & Cause Storytelling Layout",
+            "Donation Portal / Payment Gateway Setup",
+            "Volunteer Registration System",
+            "Document & Annual Report Repository",
+            "Dedicated NPO Ongoing Support Tier"
+          ],
+          "popular": false
+        }
+      ],
+      "social_media_packages": [
+        {
+          "name": "Starter",
+          "price": "R1,500",
+          "period": "per month",
+          "description": "Essential monthly presence to keep your profiles active, professional, and visually engaging.",
+          "features": [
+            "8 Custom Designed Posts / Month",
+            "Content Strategy & Copywriting",
+            "Hashtag Optimization & Scheduling",
+            "Platform Setup (Facebook / Instagram)",
+            "Monthly Performance Summary"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Growth",
+          "price": "R2,500",
+          "period": "per month",
+          "description": "Engineered for active brands wanting consistent customer touchpoints and community growth.",
+          "features": [
+            "16 Custom Designed Posts + Stories / Month",
+            "Community Engagement & Comment Moderation",
+            "Bi-Weekly Strategy Adjustments",
+            "Custom Story Templates & Reels Direction",
+            "Detailed Monthly Analytics & Growth Report"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Professional",
+          "price": "R4,000",
+          "period": "per month",
+          "description": "Full-spectrum digital marketing and social execution for maximum market visibility.",
+          "features": [
+            "24 Custom Posts + Reels / Stories / Month",
+            "Cross-Platform Management (FB, IG, LinkedIn)",
+            "Paid Ad Campaign Setup & Optimization",
+            "Active Lead Monitoring & Rapid Inquiry Handoff",
+            "Weekly Review & Dedicated Account Manager"
+          ],
+          "popular": false
+        }
+      ]
+    },
+    {
+      "section_id": "additional_services",
+      "component": "AdditionalServices.js",
+      "description": "Dedicated clean modular section detailing add-on capabilities and ongoing peace-of-mind maintenance packages.",
+      "services": [
+        {"title": "Monthly Website Maintenance & Care Plan", "price": "From R650/month", "detail": "Security updates, plugin management, regular offsite backups, uptime monitoring, and 2 hours of monthly content updates."},
+        {"title": "Domain Registration & High-Speed Hosting Setup", "price": "From R350/year", "detail": "Fast SSD South African or global hosting setup with custom business email accounts (you@yourbusiness.co.za)."},
+        {"title": "E-Commerce & Online Store Expansion", "price": "From R3,500", "detail": "Full PayFast, Ozow, or Yoco payment gateway integration with product inventory, shipping rules, and abandoned cart alerts."},
+        {"title": "Copywriting & Brand Voice Strategy", "price": "From R1,200", "detail": "Persuasive sales copywriting, punchy microcopy, and SEO-crafted articles tailored to your brand personality."},
+        {"title": "Speed & Core Web Vitals Optimization", "price": "From R1,500", "detail": "Deep performance tune-up to score 90+ on Google PageSpeed Insights, reduce bounce rates, and improve Google rankings."}
+      ]
+    },
+    {
+      "section_id": "portfolio",
+      "component": "PortfolioComingSoon.js",
+      "description": "Honest, high-end 'Projects In Development / Coming Soon' gallery showcase. Does NOT invent fake clients or fake testimonials. Instead, it displays stunning, interactive wireframe/mockup preview tiles with live status indicators ('Case Study Dropping Q2 2026', 'Fintech Client Build in Progress', 'Boutique E-Commerce In Production'), inviting visitors to request an early portfolio preview or prototype via WhatsApp."
+    },
+    {
+      "section_id": "contact",
+      "component": "ContactSection.js",
+      "description": "Comprehensive contact suite featuring direct WhatsApp integration (South Africa: 0754660909), official agency email (mdunyelwalukhanyo@gmail.com), interactive WhatsApp enquiry form with auto-formatted pre-filled message generator, and service quote selector.",
+      "form_fields": [
+        "Full Name",
+        "Company / Organization",
+        "Select Service / Package (Launch, Business, Business Plus, NPO, Social Media, Custom)",
+        "Budget Range / Timeline",
+        "Project Description / Vision"
+      ],
+      "whatsapp_flow": "When user clicks 'Send via WhatsApp', creates a formatted URL (https://wa.me/27754660909?text=...) with their details encoded, opening WhatsApp immediately so there is zero friction or lost inquiries."
+    },
+    {
+      "section_id": "footer",
+      "component": "Footer.js",
+      "description": "Dark charcoal (#242424) high-contrast architectural footer. Massive logo branding, quick links, direct contacts, WhatsApp fast-dial button, copyright notice, and 'Crafted with digital expertise in South Africa' badge."
+    }
+  ],
+  "technical_and_interaction_rules": {
+    "smooth_scrolling": "Native smooth scrolling with fine-grained CSS / lightweight hook; avoids browser jitter.",
+    "framer_motion": "Staggered fade-up entrances, subtle tilt micro-interactions on pricing cards, glowing hover borders on bento service items.",
+    "whatsapp_integration": {
+      "phone_raw": "0754660909",
+      "phone_international": "27754660909",
+      "link_builder": "https://wa.me/27754660909?text=${encodeURIComponent(message)}"
+    },
+    "testing_attributes": "All buttons, inputs, links, tabs, and interactive containers must have descriptive data-testid attributes (e.g. data-testid='hero-cta-quote', data-testid='pricing-tab-website', data-testid='whatsapp-submit-btn')."
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Never create generic centered SaaS layouts with purplish gradient blobs. Stick religiously to the brand identity: #242424, #545454, clean off-white (#F8F9FA) and vivid orange (#FF751F).",
+    "Font must be Poppins (import from Google Fonts in index.html or CSS). Ensure headers are tight (tracking-tight) and bold.",
+    "Do NOT invent fake client logos or fake client testimonials. Treat the portfolio section with high design esteem as 'Case Studies & Production Builds Coming Soon' with architectural preview mockups and an invitation to request early prototypes.",
+    "All packages must accurately reflect South African Rand (ZAR - R) pricing as specified in the prompt (Launch R2,500; Business R5,500; Business Plus R8,500; NPO Website R4,500; Social Media Starter R1,500/m; Growth R2,500/m; Professional R4,000/m).",
+    "Include both 'Get a Quote' and 'Start Your Project' action items throughout the experience.",
+    "Make the WhatsApp integration live and functional with 0754660909 (+27754660909) and email mdunyelwalukhanyo@gmail.com.",
+    "All files are React .js files, with Tailwind CSS and Radix/Lucide icons. Every interactive element must include data-testid."
+  ]
+}
