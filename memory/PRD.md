@@ -21,6 +21,10 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 9 (2026-11-30)
+- Thin "Technology & Tools" marquee on Home (after hero): JavaScript, React (Simple Icons, saved to /public/logos), Figma (official multicolour mark), AI-assisted development (sparkle icon); slow 60s loop
+- FAQ section now titled with a big "FAQ" heading (Pricing + Contact pages)
+
 ## Iteration 8 (2026-11-30)
 - Portfolio now shows real work: Uhambo Lwam (uhambolwam.com) and Zandile Mqwathi (zandilemqwathi.co.za) with browser-frame screenshot covers (/public/images/work-*.webp), Sibzy Tours and Adventure Cape Town business card (public asset URL, 3D tilt cover), plus "More projects coming soon" tile
 

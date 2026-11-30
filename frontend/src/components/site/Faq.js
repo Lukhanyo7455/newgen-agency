@@ -7,9 +7,10 @@ export const Faq = () => (
     <div className="mx-auto grid max-w-[1400px] gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:px-12">
       <div className="lg:col-span-4">
         <Eyebrow>Common questions</Eyebrow>
-        <h2 className="mt-6 text-3xl font-bold leading-[1.1] tracking-tight text-[#242424] sm:text-4xl">
-          <MaskLines inView delay={0} lines={[{ text: "Good to know" }, { text: "before you start.", className: "text-[#545454]" }]} />
+        <h2 className="mt-6 text-6xl font-extrabold leading-none tracking-[-0.04em] text-[#242424] sm:text-7xl lg:text-8xl" data-testid="faq-title">
+          <MaskLines inView delay={0} lines={[{ text: "FAQ" }]} />
         </h2>
+        <p className="mt-6 max-w-xs text-base leading-relaxed text-[#545454] md:text-lg">Good to know before you start your project.</p>
       </div>
       <Reveal className="lg:col-span-8">
         <Accordion type="single" collapsible defaultValue="faq-0" className="border-t border-[#242424]/12">
