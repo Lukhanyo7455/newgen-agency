@@ -37,7 +37,7 @@ export const Navbar = () => {
         <Link to="/" data-testid="nav-logo" aria-label="NEWGEN DESIGNS home" className="relative z-50">
           <Logo light={light || open} className="h-12 sm:h-14" />
         </Link>
-        <ul className="hidden items-center gap-9 lg:flex">
+        <ul className="ml-auto mr-10 hidden items-center gap-9 lg:flex">
           {NAV.map((n) => (
             <li key={n.id}>
               <NavLink
