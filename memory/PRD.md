@@ -21,7 +21,14 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 2 (2026-11-30)
+- Real logo (transparent light/dark versions in /public/images) in navbar + footer
+- Removed all numbering; removed social media service everywhere
+- Pricing tab switch: Website packages / Maintenance (Basic R350, Standard R650, Premium R1,200 per month)
+- Additional services now show prices (From R250–R1,500, extra pages R400)
+- New How We Work 4-step section; more spacing, less visual clutter (hero list, scroll cue, card circuits, portfolio tiles removed)
+
 ## Backlog
-- P0: Confirm package inclusions (placeholders written in site.js) and add-on prices
+- P0: Confirm package inclusions, maintenance plan prices and add-on prices (placeholders in site.js)
 - P1: Real portfolio case studies once available; sitemap.xml once domain is known; OG share image
 - P2: Process/how-we-work section, FAQ section

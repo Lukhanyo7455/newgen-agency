@@ -1,13 +1,13 @@
 import { useState } from "react";
 import { Mail, MessageCircle, Phone } from "lucide-react";
-import { CONTACT, WEB_PACKAGES, SOCIAL_PACKAGES, SERVICES, wa } from "@/lib/site";
+import { CONTACT, WEB_PACKAGES, MAINTENANCE_PACKAGES, SERVICES, wa } from "@/lib/site";
 import { Eyebrow, MaskLines, Reveal } from "./Motion";
 
 const OPTIONS = [
   ...WEB_PACKAGES.map((p) => `${p.name} website (${p.price})`),
-  ...SOCIAL_PACKAGES.map((p) => `${p.name} social media (${p.price}/month)`),
+  ...MAINTENANCE_PACKAGES.map((p) => `${p.name} maintenance (${p.price}/month)`),
   ...SERVICES.map((s) => s.title),
-  "Additional services / maintenance",
+  "Additional services",
   "Not sure yet",
 ];
 
@@ -50,7 +50,7 @@ export const Contact = () => {
   ];
 
   return (
-    <section id="contact" data-testid="contact-section" className="bg-[#EDECE8] py-24 sm:py-32 lg:py-40">
+    <section id="contact" data-testid="contact-section" className="bg-[#EDECE8] py-28 sm:py-36 lg:py-48">
       <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-16 px-5 sm:px-8 lg:grid-cols-12 lg:gap-10 lg:px-12">
         <div className="min-w-0 lg:col-span-5">
           <Eyebrow>Contact</Eyebrow>

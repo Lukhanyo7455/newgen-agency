@@ -3,7 +3,6 @@ import { ArrowUpRight } from "lucide-react";
 import { SERVICES, wa } from "@/lib/site";
 import { Eyebrow, MaskLines, Reveal } from "./Motion";
 import { PrimaryBtn } from "./Buttons";
-import { CircuitField } from "./CircuitField";
 
 const Card = ({ s, i }) => {
   const tone = s.dark
@@ -25,9 +24,7 @@ const Card = ({ s, i }) => {
       whileHover={{ y: -6 }}
       className={`group relative flex min-h-[260px] flex-col justify-between overflow-hidden rounded-[1.75rem] border border-[#242424]/10 p-7 sm:p-9 ${tone} ${s.span}`}
     >
-      {s.dark && <CircuitField className="pointer-events-none absolute -right-32 -top-10 h-[120%] w-[110%] opacity-40" />}
-      <div className="relative flex items-start justify-between">
-        <span className={`font-mono text-xs ${s.dark ? "text-[#FF9A5C]" : s.accent ? "text-[#2a1a10]" : "text-[#C2500B]"}`}>{s.no}</span>
+      <div className="relative flex items-start justify-end">
         <span className={`grid h-11 w-11 place-items-center rounded-full border transition-[transform,background-color] duration-500 group-hover:rotate-45 ${s.dark ? "border-white/20 group-hover:bg-[#FF751F]" : s.accent ? "border-[#242424]/30 group-hover:bg-[#242424] group-hover:text-white" : "border-[#242424]/15 group-hover:bg-[#FF751F]"}`}>
           <ArrowUpRight className="h-4 w-4" />
         </span>
@@ -48,7 +45,7 @@ const Card = ({ s, i }) => {
 };
 
 export const Services = () => (
-  <section id="services" data-testid="services-section" className="bg-[#EDECE8] py-24 sm:py-32 lg:py-40">
+  <section id="services" data-testid="services-section" className="bg-[#EDECE8] py-28 sm:py-36 lg:py-48">
     <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
       <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
         <div>
@@ -58,11 +55,11 @@ export const Services = () => (
           </h2>
         </div>
         <Reveal className="max-w-sm">
-          <p className="text-base leading-relaxed text-[#4a4a4a]">Six focused services, one studio. Pick what you need today and grow into the rest.</p>
+          <p className="text-base leading-relaxed text-[#4a4a4a]">Focused services, one studio. Pick what you need today and grow into the rest.</p>
           <PrimaryBtn href="#pricing" testid="services-view-pricing-btn" className="mt-6">See pricing</PrimaryBtn>
         </Reveal>
       </div>
-      <div className="mt-16 grid auto-rows-[minmax(260px,auto)] grid-cols-1 gap-4 md:grid-cols-12 lg:gap-5">
+      <div className="mt-20 grid auto-rows-[minmax(280px,auto)] grid-cols-1 gap-5 md:grid-cols-12 lg:gap-6">
         {SERVICES.map((s, i) => <Card key={s.id} s={s} i={i} />)}
       </div>
     </div>

@@ -4,9 +4,6 @@ export const CONTACT = {
   email: "mdunyelwalukhanyo@gmail.com",
 };
 
-export const LOGO_URL =
-  "https://customer-assets-agu9un31.emergentagent.net/job_1e4d9058-df4f-48f0-b200-b9dec68b5195/artifacts/6253f561cca48452_Black%20and%20White%20Geometric%20Techworld%20Logo-5.png";
-
 export const wa = (text = "Hi NEWGEN DESIGNS, I'd like to get a quote.") =>
   `https://wa.me/${CONTACT.phoneIntl}?text=${encodeURIComponent(text)}`;
 
@@ -21,7 +18,6 @@ export const NAV = [
 export const SERVICES = [
   {
     id: "web",
-    no: "01",
     title: "Website Design & Development",
     text: "Custom, mobile-first websites designed around your brand and built to load fast, rank well and turn visitors into enquiries.",
     tags: ["Custom design", "Responsive build", "SEO foundations"],
@@ -30,38 +26,27 @@ export const SERVICES = [
   },
   {
     id: "redesign",
-    no: "02",
     title: "Website Redesign",
     text: "Give an outdated site a modern look, clearer structure and a smoother experience on every device.",
     span: "md:col-span-4",
   },
   {
     id: "branding",
-    no: "03",
     title: "Branding & Graphic Design",
     text: "Logos, colour systems and graphics that make your business instantly recognisable.",
     span: "md:col-span-4",
   },
   {
-    id: "social",
-    no: "04",
-    title: "Social Media Management",
-    text: "Planned, designed and scheduled content that keeps your profiles active and your audience engaged.",
-    span: "md:col-span-6",
-  },
-  {
     id: "npo",
-    no: "05",
     title: "Digital Solutions for NPOs",
     text: "Purpose-built websites and content for non-profits, at a dedicated NPO rate, to tell your story and grow support.",
     span: "md:col-span-6",
   },
   {
     id: "ai",
-    no: "06",
     title: "AI-Assisted Special Features",
-    text: "Smart additions like FAQ assistants, automated enquiry handling and AI-supported content, built into your site where they genuinely help.",
-    span: "md:col-span-12",
+    text: "Smart additions like FAQ assistants and automated enquiry handling, built in where they genuinely help.",
+    span: "md:col-span-6",
     accent: true,
   },
 ];
@@ -99,47 +84,54 @@ export const WEB_PACKAGES = [
   },
 ];
 
-export const SOCIAL_PACKAGES = [
+// Maintenance prices are editable placeholders — confirm with NEWGEN DESIGNS.
+export const MAINTENANCE_PACKAGES = [
   {
-    name: "Starter",
-    price: "R1,500",
+    name: "Basic Care",
+    price: "R350",
     note: "per month",
-    blurb: "Stay visible and consistent on the platforms that matter most.",
-    items: ["Up to 2 platforms", "8 designed posts per month", "Captions & hashtags", "Monthly scheduling"],
+    blurb: "Keep your website safe, backed up and running smoothly.",
+    items: ["Monthly backups", "Security & software updates", "Uptime monitoring", "1 small content update"],
   },
   {
-    name: "Growth",
-    price: "R2,500",
+    name: "Standard Care",
+    price: "R650",
     note: "per month",
-    blurb: "More content and more engagement for brands ready to build community.",
-    items: ["Up to 3 platforms", "12 designed posts per month", "Stories included", "Basic engagement replies", "Monthly report"],
+    blurb: "Regular updates and checks for businesses that change often.",
+    items: ["Everything in Basic Care", "Up to 3 content updates", "Speed checks", "Monthly report"],
     featured: true,
   },
   {
-    name: "Professional",
-    price: "R4,000",
+    name: "Premium Care",
+    price: "R1,200",
     note: "per month",
-    blurb: "Full-service social management for maximum presence.",
-    items: ["Up to 4 platforms", "20 designed posts per month", "Reels & short video edits", "Community management", "Monthly report & strategy call"],
+    blurb: "Hands-on support so your website keeps growing with you.",
+    items: ["Everything in Standard Care", "Up to 6 content updates", "Small design changes", "SEO check-ups", "Priority support"],
   },
 ];
 
+// Add-on prices are editable placeholders — confirm with NEWGEN DESIGNS.
 export const EXTRAS = [
-  { title: "Website maintenance", text: "Monthly updates, backups, security checks and small content changes.", tag: "Monthly" },
-  { title: "Domain & hosting setup", text: "We register your domain and get your site live on reliable hosting.", tag: "Once-off" },
-  { title: "Business email setup", text: "Professional email addresses on your own domain.", tag: "Once-off" },
-  { title: "Logo & brand kit", text: "A logo, colour palette and fonts ready for print and digital.", tag: "Once-off" },
-  { title: "Google Business Profile", text: "Set up or refresh your listing so local customers can find you.", tag: "Once-off" },
-  { title: "Content updates", text: "New pages, sections, images or copy added to an existing site.", tag: "As needed" },
-  { title: "AI feature add-on", text: "Add a smart FAQ assistant or automated enquiry flow to any site.", tag: "Add-on" },
-  { title: "Extra pages", text: "Grow your website beyond your package as your business grows.", tag: "Per page" },
+  { title: "Domain & hosting setup", text: "We register your domain and get your site live on reliable hosting.", price: "From R450" },
+  { title: "Business email setup", text: "Professional email addresses on your own domain.", price: "From R250" },
+  { title: "Logo & brand kit", text: "A logo, colour palette and fonts ready for print and digital.", price: "From R1,200" },
+  { title: "Google Business Profile", text: "Set up or refresh your listing so local customers can find you.", price: "From R350" },
+  { title: "Content updates", text: "New sections, images or copy added to an existing site.", price: "From R250" },
+  { title: "AI feature add-on", text: "Add a smart FAQ assistant or automated enquiry flow to any site.", price: "From R1,500" },
+  { title: "Extra pages", text: "Grow your website beyond your package as your business grows.", price: "R400 per page" },
+];
+
+export const STEPS = [
+  { title: "Enquire", text: "Send us a WhatsApp or the enquiry form with a few details about your business." },
+  { title: "Plan & quote", text: "We agree on your goals, pages and features, then send a clear quote." },
+  { title: "Design & build", text: "We design and develop your site, sharing progress so you can give feedback." },
+  { title: "Launch & support", text: "Your site goes live, and we stay on hand for updates and maintenance." },
 ];
 
 export const MARQUEE = [
   "Websites",
   "Redesigns",
   "Branding",
-  "Social Media",
   "NPO Solutions",
   "AI Features",
 ];

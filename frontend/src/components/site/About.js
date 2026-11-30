@@ -16,7 +16,7 @@ export const About = () => {
   const imgY = useTransform(scrollYProgress, [0, 1], ["-8%", "8%"]);
 
   return (
-    <section id="about" ref={ref} data-testid="about-section" className="bg-[#F6F5F2] py-24 sm:py-32 lg:py-40">
+    <section id="about" ref={ref} data-testid="about-section" className="bg-[#F6F5F2] py-28 sm:py-36 lg:py-48">
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-7">
@@ -34,7 +34,7 @@ export const About = () => {
             </h2>
             <Reveal delay={0.15} className="mt-8 max-w-xl space-y-5 text-base leading-relaxed text-[#4a4a4a] md:text-lg">
               <p>
-                NEWGEN DESIGNS blends design, technology and strategy to create websites, brands and social content that look premium and work hard for your business.
+                NEWGEN DESIGNS blends design, technology and strategy to create websites and brands that look premium and work hard for your business.
               </p>
               <p>
                 From first-time founders to established companies and non-profits, we make professional digital presence affordable, clear and built for the next generation of customers.
@@ -67,7 +67,7 @@ export const About = () => {
         <div className="mt-20 grid gap-px overflow-hidden rounded-3xl border border-[#242424]/10 bg-[#242424]/10 sm:grid-cols-2 lg:mt-28 lg:grid-cols-4">
           {PILLARS.map((p, i) => (
             <Reveal key={p.t} delay={i * 0.08} className="group bg-[#F6F5F2] p-7 transition-colors duration-500 hover:bg-white sm:p-8">
-              <span className="font-mono text-xs text-[#C2500B]">0{i + 1}</span>
+              <span className="block h-1.5 w-1.5 rounded-full bg-[#FF751F]" />
               <h3 className="mt-6 text-lg font-semibold text-[#242424]">{p.t}</h3>
               <p className="mt-2 text-sm leading-relaxed text-[#545454]">{p.d}</p>
             </Reveal>

@@ -9,15 +9,12 @@ export const HexMark = ({ className = "h-8 w-8" }) => (
   </svg>
 );
 
-export const Wordmark = ({ light = false, className = "" }) => (
-  <span className={`inline-flex items-center gap-2.5 ${className}`}>
-    <HexMark className="h-9 w-9 shrink-0" />
-    <span className="flex flex-col leading-none">
-      <span className="text-lg font-extrabold tracking-tight">
-        <span className={light ? "text-white" : "text-[#242424]"}>NEW</span>
-        <span className="text-[#FF751F]">GEN</span>
-      </span>
-      <span className="mt-1 text-[9px] font-bold tracking-[0.55em] text-[#FF751F]">DESIGNS</span>
-    </span>
-  </span>
+export const Logo = ({ light = false, className = "h-11" }) => (
+  <img
+    src={light ? "/images/logo-light.png" : "/images/logo-dark.png"}
+    alt="NEWGEN DESIGNS"
+    width="1334"
+    height="566"
+    className={`w-auto ${className}`}
+  />
 );

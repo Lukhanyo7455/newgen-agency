@@ -1,5 +1,6 @@
-import { CONTACT, LOGO_URL, NAV, wa } from "@/lib/site";
+import { CONTACT, NAV, wa } from "@/lib/site";
 import { PrimaryBtn } from "./Buttons";
+import { Logo } from "./Brand";
 
 export const Footer = () => (
   <footer data-testid="site-footer" className="relative overflow-hidden bg-[#242424] text-white">
@@ -33,8 +34,8 @@ export const Footer = () => (
         </div>
       </div>
 
-      <div className="mt-20 aspect-[16/9] overflow-hidden rounded-t-[2rem] bg-[#545454] sm:aspect-[16/5]">
-        <img src={LOGO_URL} alt="NEWGEN DESIGNS logo" loading="lazy" className="h-full w-full object-cover" data-testid="footer-logo" />
+      <div className="mt-24 border-t border-white/10 pt-16" data-testid="footer-logo">
+        <Logo light className="h-20 sm:h-28" />
       </div>
     </div>
     <div className="mx-auto flex max-w-[1400px] flex-col justify-between gap-2 px-5 py-6 text-xs text-zinc-400 sm:flex-row sm:px-8 lg:px-12">

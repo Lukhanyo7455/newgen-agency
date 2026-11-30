@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { NAV, wa } from "@/lib/site";
-import { Wordmark } from "./Brand";
+import { Logo } from "./Brand";
 import { PrimaryBtn } from "./Buttons";
 
 export const Navbar = () => {
@@ -25,9 +25,9 @@ export const Navbar = () => {
         scrolled ? "border-b border-[#242424]/10 bg-[#F6F5F2]/80 backdrop-blur-xl" : "border-b border-transparent"
       }`}
     >
-      <nav className="mx-auto flex h-[72px] max-w-[1400px] items-center justify-between px-5 sm:px-8 lg:px-12" aria-label="Main">
+      <nav className="mx-auto flex h-[84px] max-w-[1400px] items-center justify-between px-5 sm:px-8 lg:px-12" aria-label="Main">
         <a href="#top" data-testid="nav-logo" aria-label="NEWGEN DESIGNS home" className="relative z-50">
-          <Wordmark light={light || open} />
+          <Logo light={light || open} className="h-12 sm:h-14" />
         </a>
         <ul className="hidden items-center gap-9 lg:flex">
           {NAV.map((n) => (
@@ -75,9 +75,8 @@ export const Navbar = () => {
                     href={`#${n.id}`}
                     onClick={() => setOpen(false)}
                     data-testid={`mobile-nav-link-${n.id}`}
-                    className="flex items-baseline gap-4 py-2 text-4xl font-bold tracking-tight text-white"
+                    className="block py-2 text-4xl font-bold tracking-tight text-white"
                   >
-                    <span className="font-mono text-xs text-[#FF9A5C]">0{i + 1}</span>
                     {n.label}
                   </a>
                 </motion.li>

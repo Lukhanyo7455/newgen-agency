@@ -8,6 +8,7 @@ import { Marquee } from "@/components/site/Marquee";
 import { About } from "@/components/site/About";
 import { Services } from "@/components/site/Services";
 import { Pricing } from "@/components/site/Pricing";
+import { Process } from "@/components/site/Process";
 import { Extras } from "@/components/site/Extras";
 import { Portfolio } from "@/components/site/Portfolio";
 import { Contact } from "@/components/site/Contact";
@@ -40,6 +41,7 @@ function App() {
         <Marquee />
         <About />
         <Services />
+        <Process />
         <Pricing />
         <Extras />
         <Portfolio />

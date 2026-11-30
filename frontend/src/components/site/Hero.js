@@ -31,7 +31,7 @@ export const Hero = () => {
       className="ng-grain relative overflow-hidden bg-[#242424] text-white"
     >
       <motion.div style={{ y: fieldY }} className="pointer-events-none absolute inset-0">
-        <CircuitField className="absolute -right-[20%] top-0 h-full w-[120%] opacity-70 lg:-right-[8%] lg:w-[75%]" />
+        <CircuitField className="absolute -right-[20%] top-0 h-full w-[120%] opacity-40 lg:-right-[8%] lg:w-[75%]" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_20%_60%,#242424_30%,transparent_70%)]" />
       </motion.div>
 
@@ -67,16 +67,6 @@ export const Hero = () => {
             <PrimaryBtn href="#contact" testid="hero-start-project-btn">Start Your Project</PrimaryBtn>
             <GhostBtn href={wa()} external light testid="hero-get-quote-btn">Get a Quote</GhostBtn>
           </motion.div>
-          <motion.ul
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 1.2, duration: 1 }}
-            className="mt-14 flex flex-wrap gap-x-6 gap-y-2 font-mono text-xs uppercase tracking-[0.2em] text-zinc-400"
-          >
-            {["Websites from R2,500", "NPO rates", "AI-ready"].map((t) => (
-              <li key={t} className="flex items-center gap-2"><span className="h-px w-4 bg-[#FF751F]" />{t}</li>
-            ))}
-          </motion.ul>
         </div>
 
         <motion.div style={{ y: mockY }} className="lg:col-span-5" >
@@ -94,10 +84,6 @@ export const Hero = () => {
         </motion.div>
       </div>
 
-      <div className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 font-mono text-[11px] uppercase tracking-[0.3em] text-zinc-400 md:flex">
-        Scroll
-        <span className="relative h-10 w-px overflow-hidden bg-white/15"><span className="ng-scrollcue absolute inset-x-0 top-0 h-4 bg-[#FF751F]" /></span>
-      </div>
     </section>
   );
 };

@@ -1,12 +1,12 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Check } from "lucide-react";
-import { WEB_PACKAGES, SOCIAL_PACKAGES, wa } from "@/lib/site";
+import { WEB_PACKAGES, MAINTENANCE_PACKAGES, wa } from "@/lib/site";
 import { Eyebrow, MaskLines } from "./Motion";
 
 const TABS = [
   { id: "web", label: "Website packages", data: WEB_PACKAGES, cols: "lg:grid-cols-4" },
-  { id: "social", label: "Social media", data: SOCIAL_PACKAGES, cols: "lg:grid-cols-3" },
+  { id: "maintenance", label: "Maintenance", data: MAINTENANCE_PACKAGES, cols: "lg:grid-cols-3" },
 ];
 
 const PriceCard = ({ p, i, group }) => {
@@ -58,7 +58,7 @@ export const Pricing = () => {
   const [tab, setTab] = useState("web");
   const active = TABS.find((t) => t.id === tab);
   return (
-    <section id="pricing" data-testid="pricing-section" className="relative bg-[#242424] py-24 text-white sm:py-32 lg:py-40">
+    <section id="pricing" data-testid="pricing-section" className="relative bg-[#242424] py-28 text-white sm:py-36 lg:py-48">
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
         <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
           <div>
@@ -84,11 +84,11 @@ export const Pricing = () => {
             ))}
           </div>
         </div>
-        <div key={tab} className={`mt-14 grid gap-4 sm:grid-cols-2 lg:gap-5 ${active.cols}`} data-testid={`pricing-grid-${tab}`}>
-          {active.data.map((p, i) => <PriceCard key={p.name} p={p} i={i} group={tab === "web" ? "website" : "social media"} />)}
+        <div key={tab} className={`mt-16 grid gap-5 sm:grid-cols-2 lg:gap-6 ${active.cols}`} data-testid={`pricing-grid-${tab}`}>
+          {active.data.map((p, i) => <PriceCard key={p.name} p={p} i={i} group={tab === "web" ? "website" : "maintenance"} />)}
         </div>
         <p className="mt-8 font-mono text-xs uppercase tracking-widest text-zinc-400">
-          {tab === "social" ? "Monthly plans · content tailored to your brand" : "Once-off project fees · domain & hosting quoted separately"}
+          {tab === "maintenance" ? "Monthly care plans · cancel or change anytime with notice" : "Once-off project fees · domain & hosting listed under additional services"}
         </p>
       </div>
     </section>
