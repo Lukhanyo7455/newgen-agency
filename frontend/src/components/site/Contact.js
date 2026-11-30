@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mail, MessageCircle, Phone } from "lucide-react";
+import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { CONTACT, WEB_PACKAGES, MAINTENANCE_PACKAGES, SERVICES, wa, salePrice, SALE_ACTIVE } from "@/lib/site";
 import { Eyebrow, MaskLines, Reveal } from "./Motion";
 
@@ -47,6 +47,7 @@ export const Contact = () => {
     { icon: MessageCircle, label: "WhatsApp", value: CONTACT.phoneDisplay, href: wa(), id: "whatsapp" },
     { icon: Phone, label: "Call", value: CONTACT.phoneDisplay, href: `tel:+${CONTACT.phoneIntl}`, id: "phone" },
     { icon: Mail, label: "Email", value: CONTACT.email, href: `mailto:${CONTACT.email}`, id: "email" },
+    { icon: MapPin, label: "Address", value: "Cape Town, South Africa", href: "https://www.google.com/maps/search/?api=1&query=Cape+Town,+South+Africa", id: "address" },
   ];
 
   return (
@@ -65,7 +66,7 @@ export const Contact = () => {
               <li key={d.id}>
                 <a
                   href={d.href}
-                  {...(d.id === "whatsapp" ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                  {...(d.id === "whatsapp" || d.id === "address" ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   data-testid={`contact-${d.id}-link`}
                   className="group flex items-center gap-5 bg-[#F6F5F2] px-6 py-5 transition-colors duration-300 hover:bg-white"
                 >
@@ -74,7 +75,7 @@ export const Contact = () => {
                   </span>
                   <span className="min-w-0">
                     <span className="block font-mono text-[11px] uppercase tracking-[0.2em] text-[#545454]">{d.label}</span>
-                    <span className="block truncate text-base font-semibold text-[#242424]">{d.value}</span>
+                    <span className="block break-all text-base font-semibold text-[#242424]">{d.value}</span>
                   </span>
                 </a>
               </li>

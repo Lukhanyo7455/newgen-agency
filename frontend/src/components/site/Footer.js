@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-import { CONTACT, NAV, wa } from "@/lib/site";
+import { Snowflake } from "lucide-react";
+import { CONTACT, NAV, wa, SALE_ACTIVE } from "@/lib/site";
 import { PrimaryBtn } from "./Buttons";
 import { Logo } from "./Brand";
 
@@ -41,6 +42,12 @@ export const Footer = () => (
       <div className="mt-24 border-t border-white/10 pt-16" data-testid="footer-logo">
         <Logo light className="h-20 sm:h-28" />
       </div>
+      {SALE_ACTIVE && (
+        <p className="mt-10 flex items-start gap-3 text-sm leading-relaxed text-zinc-300 sm:items-center sm:text-base" data-testid="footer-festive-greeting">
+          <Snowflake className="mt-0.5 h-4 w-4 shrink-0 text-[#FF9A5C] sm:mt-0" aria-hidden="true" />
+          <span>Season's greetings from the NEWGEN DESIGNS team. Thank you for your support, and we wish you a joyful festive season and a prosperous new year.</span>
+        </p>
+      )}
     </div>
     <div className="mx-auto flex max-w-[1400px] flex-col justify-between gap-2 px-5 py-6 text-xs text-zinc-400 sm:flex-row sm:px-8 lg:px-12">
       <p>© {new Date().getFullYear()} NEWGEN DESIGNS. All rights reserved.</p>
