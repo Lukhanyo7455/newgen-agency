@@ -21,6 +21,9 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 8 (2026-11-30)
+- Portfolio now shows real work: Uhambo Lwam (uhambolwam.com) and Zandile Mqwathi (zandilemqwathi.co.za) with browser-frame screenshot covers (/public/images/work-*.webp), Sibzy Tours and Adventure Cape Town business card (public asset URL, 3D tilt cover), plus "More projects coming soon" tile
+
 ## Iteration 7 (2026-11-30)
 - Services re-laid out: featured Website Design & Development row (branded mockup image + points + From price + CTA) and 3 equal cards (points, price line, Get a Quote) — on Home and Services page
 - Festive Season Sale 30% off until 15 Feb 2027: top sale bar (all pages), hero promo pill, pricing banner; auto-ends via SALE_ACTIVE date check in site.js

@@ -37,7 +37,7 @@ export const PricingPage = () => (
 
 export const PortfolioPage = () => (
   <>
-    <PageHeader title="Portfolio" eyebrow="Portfolio" lines={[{ text: "Our work," }, { text: "on the way.", className: "text-[#FF751F]" }]} />
+    <PageHeader title="Portfolio" eyebrow="Portfolio" lines={[{ text: "Our work," }, { text: "so far.", className: "text-[#FF751F]" }]} text="A selection of websites and designs we've created, with more on the way." />
     <Portfolio />
   </>
 );
