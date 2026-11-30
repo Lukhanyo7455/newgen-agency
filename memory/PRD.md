@@ -21,6 +21,10 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 15 (2026-11-30)
+- Compare table: single compact responsive table; all 4 packages fit side by side at 390px (no horizontal scroll), full size on desktop
+- Festive theme: snowflakes/snow replaced with custom Santa hat icon (sale bar, hero 30% badge, pricing banner, -30% badges, footer greeting) and warm gold twinkles in sale bar
+
 ## Iteration 14 (2026-11-30)
 - Footer: address (Cape Town, South Africa), separate "Website made by NEWGEN DESIGNS" strip, festive season's greetings line (auto-hides when sale ends); JSON-LD address added
 - Contact page: Address row (opens Google Maps); email wraps on mobile instead of truncating

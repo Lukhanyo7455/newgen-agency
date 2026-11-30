@@ -3,6 +3,7 @@ import { motion, useMotionValue, useScroll, useSpring, useTransform } from "fram
 import { wa, SALE_ACTIVE, SALE_PERCENT, SALE_END_LABEL } from "@/lib/site";
 import { Link } from "react-router-dom";
 import { Gift } from "lucide-react";
+import { SantaHat } from "./SantaHat";
 import { CircuitField } from "./CircuitField";
 import { DeviceMockup } from "./DeviceMockup";
 import { MaskLines, Eyebrow } from "./Motion";
@@ -76,7 +77,7 @@ export const Hero = () => {
                 data-testid="hero-sale-promo"
                 className="mt-10 inline-flex items-center gap-3 rounded-full border border-[#FF751F]/40 bg-[#FF751F]/10 py-2 pl-2 pr-5 text-sm text-white transition-colors hover:border-[#FF751F]"
               >
-                <span className="rounded-full bg-[#FF751F] px-3 py-1 text-xs font-bold text-[#1a1a1a]">{SALE_PERCENT}% OFF</span>
+                <span className="relative rounded-full bg-[#FF751F] px-3 py-1 text-xs font-bold text-[#1a1a1a]"><SantaHat className="absolute -left-2.5 -top-3.5 h-5 w-5 -rotate-12" />{SALE_PERCENT}% OFF</span>
                 <Gift className="h-4 w-4 shrink-0 text-[#FF9A5C]" aria-hidden="true" />
                 Festive sale on all packages until {SALE_END_LABEL}
               </Link>

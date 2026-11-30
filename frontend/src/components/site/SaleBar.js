@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { Snowflake } from "lucide-react";
+import { SantaHat } from "./SantaHat";
 import { SALE_ACTIVE, SALE_END_LABEL, SALE_PERCENT } from "@/lib/site";
 
 const END = new Date("2027-02-15T23:59:59+02:00").getTime();
@@ -33,10 +33,10 @@ export const SaleBar = () => {
     >
       <span className="pointer-events-none absolute inset-0" aria-hidden="true">
         {[6, 14, 23, 37, 48, 61, 72, 84, 93].map((l, i) => (
-          <span key={l} className="ng-snow absolute top-0 h-1 w-1 rounded-full bg-white/80" style={{ left: `${l}%`, animationDelay: `${(i * 0.7) % 4}s`, animationDuration: `${3.5 + (i % 3)}s` }} />
+          <span key={l} className="ng-twinkle absolute h-1 w-1 rounded-full bg-[#FFE08A]" style={{ left: `${l}%`, top: `${20 + ((i * 23) % 60)}%`, animationDelay: `${(i * 0.5) % 3}s` }} />
         ))}
       </span>
-      <Snowflake className="relative h-3.5 w-3.5 shrink-0 text-white" aria-hidden="true" />
+      <SantaHat className="relative h-5 w-5 shrink-0" />
       <span className="relative hidden lg:inline">Festive Season Sale: {SALE_PERCENT}% off all packages until {SALE_END_LABEL}</span>
       <span className="relative lg:hidden">Festive Sale: {SALE_PERCENT}% off</span>
       <span className="relative flex items-center gap-1" data-testid="sale-countdown" aria-label={`${d} days ${h} hours ${m} minutes left`}>

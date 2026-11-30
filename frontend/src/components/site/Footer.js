@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Snowflake } from "lucide-react";
+import { SantaHat } from "./SantaHat";
 import { CONTACT, NAV, wa, SALE_ACTIVE } from "@/lib/site";
 import { PrimaryBtn } from "./Buttons";
 import { Logo } from "./Brand";
@@ -44,7 +44,7 @@ export const Footer = () => (
       </div>
       {SALE_ACTIVE && (
         <p className="mt-10 flex items-start gap-3 text-sm leading-relaxed text-zinc-300 sm:items-center sm:text-base" data-testid="footer-festive-greeting">
-          <Snowflake className="mt-0.5 h-4 w-4 shrink-0 text-[#FF9A5C] sm:mt-0" aria-hidden="true" />
+          <SantaHat className="mt-0.5 h-5 w-5 shrink-0 sm:mt-0" />
           <span>Season's greetings from the NEWGEN DESIGNS team. Thank you for your support, and we wish you a joyful festive season and a prosperous new year.</span>
         </p>
       )}
