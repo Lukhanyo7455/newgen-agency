@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { Eyebrow, MaskLines, Reveal } from "./Motion";
-import { PrimaryBtn } from "./Buttons";
+import { PrimaryBtn, GhostBtn } from "./Buttons";
 import { HexMark } from "./Brand";
 
 const SIBZY_CARD =
@@ -124,13 +124,18 @@ const ComingSoon = () => (
   </Reveal>
 );
 
-export const Portfolio = () => (
+export const Portfolio = ({ home = false }) => (
   <section id="portfolio" data-testid="portfolio-section" className="bg-[#EDECE8] py-28 sm:py-36 lg:py-44">
     <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
-      <Eyebrow>Selected work</Eyebrow>
-      <h2 className="mt-6 text-3xl font-bold leading-[1.1] tracking-tight text-[#242424] sm:text-4xl lg:text-5xl">
-        <MaskLines inView delay={0} lines={[{ text: "Work we're" }, { text: "proud of.", className: "text-[#545454]" }]} />
-      </h2>
+      <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+        <div>
+          <Eyebrow>{home ? "Latest work" : "Selected work"}</Eyebrow>
+          <h2 className="mt-6 text-3xl font-bold leading-[1.1] tracking-tight text-[#242424] sm:text-4xl lg:text-5xl">
+            <MaskLines inView delay={0} lines={[{ text: "Work we're" }, { text: "proud of.", className: "text-[#545454]" }]} />
+          </h2>
+        </div>
+        {home && <GhostBtn href="/portfolio" testid="home-view-all-work-btn" className="self-start lg:self-auto">View all work</GhostBtn>}
+      </div>
       <div className="mt-16 grid gap-6 md:grid-cols-2">
         {PROJECTS.map((p, i) => <SiteCard key={p.id} p={p} i={i} />)}
       </div>

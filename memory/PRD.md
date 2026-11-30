@@ -21,6 +21,11 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 10 (2026-11-30)
+- Tools marquee now: HTML, CSS, JavaScript, React, Figma, Adobe Illustrator, Cloudflare, AI-assisted development
+- Home shows latest work (Portfolio home variant + View all work)
+- Sale bar has live countdown (d/h/m/s) to 15 Feb 2027 23:59 SAST; hides at zero
+
 ## Iteration 9 (2026-11-30)
 - Thin "Technology & Tools" marquee on Home (after hero): JavaScript, React (Simple Icons, saved to /public/logos), Figma (official multicolour mark), AI-assisted development (sparkle icon); slow 60s loop
 - FAQ section now titled with a big "FAQ" heading (Pricing + Contact pages)

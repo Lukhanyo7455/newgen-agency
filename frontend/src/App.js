@@ -9,6 +9,7 @@ import { Services } from "@/components/site/Services";
 import { Process } from "@/components/site/Process";
 import { Showreel } from "@/components/site/Showreel";
 import { ToolsMarquee } from "@/components/site/ToolsMarquee";
+import { Portfolio } from "@/components/site/Portfolio";
 import { Footer } from "@/components/site/Footer";
 import { WhatsAppFloat } from "@/components/site/WhatsAppFloat";
 import { AboutPage, ServicesPage, PricingPage, PortfolioPage, ContactPage } from "@/pages/SitePages";
@@ -50,6 +51,7 @@ const Home = () => {
       <ToolsMarquee />
       <Showreel />
       <Services />
+      <Portfolio home />
       <Process />
     </>
   );

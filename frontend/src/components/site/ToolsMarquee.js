@@ -2,15 +2,19 @@ import { Fragment } from "react";
 import { Sparkles } from "lucide-react";
 
 const TOOLS = [
+  { name: "HTML", logo: "/logos/html5.svg" },
+  { name: "CSS", logo: "/logos/css.svg" },
   { name: "JavaScript", logo: "/logos/javascript.svg" },
   { name: "React", logo: "/logos/react.svg" },
   { name: "Figma", logo: "/logos/figma.svg" },
+  { name: "Adobe Illustrator", logo: "/logos/illustrator.svg" },
+  { name: "Cloudflare", logo: "/logos/cloudflare.svg" },
   { name: "AI-assisted development", icon: true },
 ];
 
 const Row = ({ hidden }) => (
   <ul className="flex shrink-0 items-center gap-14 pr-14 sm:gap-20 sm:pr-20" aria-hidden={hidden || undefined}>
-    {[...TOOLS, ...TOOLS].map((t, i) => (
+    {TOOLS.map((t, i) => (
       <Fragment key={`${t.name}-${i}`}>
         <li className="flex items-center gap-3 whitespace-nowrap">
           {t.icon ? (
