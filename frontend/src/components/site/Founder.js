@@ -51,11 +51,6 @@ export const Founder = () => (
           </div>
         </Reveal>
         <Reveal delay={0.15}>
-          <div className="mt-6 flex flex-wrap gap-2">
-            {["Self-taught web developer", "28 · Cape Town", "Founder"].map((t) => (
-              <span key={t} className="rounded-full border border-[#242424]/15 px-3 py-1 text-xs font-medium text-[#3a3a3a]">{t}</span>
-            ))}
-          </div>
           <p className="mt-7 max-w-xl text-base leading-relaxed text-[#4a4a4a] md:text-lg" data-testid="founder-bio">
             I'm a 28-year-old, self-taught website developer from Cape Town and the founder of NEWGEN DESIGNS. I build modern websites with honesty and care, keep you updated every step of the way, and get the job done fast without cutting corners.
           </p>
