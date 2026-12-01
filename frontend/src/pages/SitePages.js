@@ -7,13 +7,15 @@ import { Extras } from "@/components/site/Extras";
 import { Compare } from "@/components/site/Compare";
 import { Faq } from "@/components/site/Faq";
 import { Portfolio } from "@/components/site/Portfolio";
-import { Founder } from "@/components/site/Founder";
+import { Founder, FounderCompact } from "@/components/site/Founder";
+import { BankDetails } from "@/components/site/BankDetails";
 import { Contact } from "@/components/site/Contact";
 
 export const AboutPage = () => (
   <>
     <PageHeader title="About" eyebrow="About" lines={[{ text: "Design, technology" }, { text: "and strategy.", className: "text-[#FF751F]" }]} text="Meet the modern digital solutions studio behind your next website." />
     <About />
+    <FounderCompact />
     <Process />
   </>
 );
@@ -49,5 +51,6 @@ export const ContactPage = () => (
     <PageHeader title="Contact" eyebrow="Contact" lines={[{ text: "Let's talk about" }, { text: "your project.", className: "text-[#FF751F]" }]} />
     <Contact />
     <Faq />
+    <BankDetails />
   </>
 );

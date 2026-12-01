@@ -12,6 +12,7 @@ import { ToolsMarquee } from "@/components/site/ToolsMarquee";
 import { Portfolio } from "@/components/site/Portfolio";
 import { Footer } from "@/components/site/Footer";
 import { WhatsAppFloat } from "@/components/site/WhatsAppFloat";
+import { Toaster } from "@/components/ui/sonner";
 import { AboutPage, ServicesPage, PricingPage, PortfolioPage, ContactPage } from "@/pages/SitePages";
 
 const SmoothScroll = () => {
@@ -78,6 +79,7 @@ function App() {
       </main>
       <Footer />
       <WhatsAppFloat />
+      <Toaster position="bottom-center" />
     </BrowserRouter>
   );
 }
