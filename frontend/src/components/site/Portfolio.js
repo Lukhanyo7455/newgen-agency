@@ -44,7 +44,7 @@ const Tag = ({ children, live }) => (
 
 const SiteCover = ({ p }) => (
   <div className={`relative overflow-hidden px-6 pt-8 sm:px-10 sm:pt-12 ${p.tone}`}>
-    <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[#FF751F]/20 blur-3xl" />
+    <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[radial-gradient(circle,rgba(255,117,31,0.22),transparent_70%)]" />
     <div className="relative translate-y-2 overflow-hidden rounded-t-xl border border-white/10 bg-[#1b1b1b] shadow-[0_30px_80px_-20px_rgba(0,0,0,0.7)] transition-transform duration-700 ease-out group-hover:translate-y-0">
       <div className="flex items-center gap-1.5 border-b border-white/10 px-3 py-2.5">
         <span className="h-2 w-2 rounded-full bg-white/25" />
@@ -95,7 +95,7 @@ const SibzyCard = () => (
     className="group grid overflow-hidden rounded-[1.75rem] border border-[#242424]/10 bg-white transition-shadow duration-500 hover:shadow-[0_40px_80px_-40px_rgba(36,36,36,0.45)] lg:col-span-8 lg:grid-cols-5"
   >
     <div className="relative flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#1d3f7a] to-[#0f2347] px-8 py-14 sm:px-12 lg:col-span-3" style={{ perspective: 1200 }}>
-      <div className="pointer-events-none absolute -bottom-24 -left-16 h-72 w-72 rounded-full bg-[#FF751F]/25 blur-3xl" />
+      <div className="pointer-events-none absolute -bottom-24 -left-16 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(255,117,31,0.28),transparent_70%)]" />
       <img
         src={SIBZY_CARD}
         alt="Sibzy Tours and Adventure Cape Town business card"

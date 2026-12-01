@@ -72,7 +72,7 @@ export const Showreel = () => {
 
   return (
     <section ref={section} data-testid="showreel-section" className="relative overflow-hidden bg-[#161616] py-28 text-white sm:py-36 lg:py-44">
-      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[70%] w-[60%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#FF751F]/15 blur-[140px]" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_50%_45%_at_50%_50%,rgba(255,117,31,0.14),transparent_75%)]" />
       <div className="relative mx-auto grid max-w-[1400px] items-center gap-16 px-5 sm:px-8 lg:grid-cols-12 lg:gap-10 lg:px-12">
         <div className="lg:col-span-5">
           <Eyebrow light>Showreel</Eyebrow>

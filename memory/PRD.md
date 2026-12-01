@@ -21,6 +21,10 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 19 (2026-12-01)
+- Mobile menu: moved overlay outside header (header backdrop-filter was trapping the fixed overlay when scrolled); opens instantly (0.18s fade, no stagger)
+- Performance for phones: removed SVG-noise grain overlays and large CSS blur glows (replaced with radial gradients); lighter header blur
+
 ## Iteration 18 (2026-12-01)
 - Contact: enquiry form bottom-aligned with contact details (lg:items-end)
 - Bank card: Capitec logo now a cropped local file /public/images/capitec-logo.png (loads reliably); added Account type: Savings account

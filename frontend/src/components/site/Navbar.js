@@ -26,10 +26,11 @@ export const Navbar = () => {
   const light = !scrolled && !open;
 
   return (
+    <>
     <header
       data-testid="site-navbar"
-      className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,backdrop-filter] duration-500 ${
-        scrolled ? "border-b border-[#242424]/10 bg-[#F6F5F2]/80 backdrop-blur-xl" : "border-b border-transparent"
+      className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-300 ${
+        scrolled && !open ? "border-b border-[#242424]/10 bg-[#F6F5F2]/95 backdrop-blur-md" : "border-b border-transparent"
       }`}
     >
       <SaleBar />
@@ -69,20 +70,21 @@ export const Navbar = () => {
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </nav>
+    </header>
 
       <AnimatePresence>
         {open && (
           <motion.div
             data-testid="nav-mobile-menu"
-            initial={{ clipPath: "inset(0 0 100% 0)" }}
-            animate={{ clipPath: "inset(0 0 0% 0)" }}
-            exit={{ clipPath: "inset(0 0 100% 0)" }}
-            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="fixed inset-0 z-40 flex flex-col justify-between bg-[#242424] px-6 pb-10 pt-40 lg:hidden"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.18 }}
+            className="fixed inset-0 z-40 flex flex-col justify-between overflow-y-auto bg-[#242424] px-6 pb-10 pt-40 lg:hidden"
           >
             <ul className="space-y-2">
-              {NAV.map((n, i) => (
-                <motion.li key={n.id} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.15 + i * 0.05 }}>
+              {NAV.map((n) => (
+                <li key={n.id}>
                   <Link
                     to={`/${n.id}`}
                     data-testid={`mobile-nav-link-${n.id}`}
@@ -90,7 +92,7 @@ export const Navbar = () => {
                   >
                     {n.label}
                   </Link>
-                </motion.li>
+                </li>
               ))}
             </ul>
             <PrimaryBtn href="/contact" testid="mobile-nav-start-project" className="self-start">
@@ -99,6 +101,6 @@ export const Navbar = () => {
           </motion.div>
         )}
       </AnimatePresence>
-    </header>
+    </>
   );
 };

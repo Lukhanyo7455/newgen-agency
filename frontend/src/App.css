@@ -32,6 +32,9 @@
 }
 
 .ng-grain::before {
+  content: none;
+}
+.ng-grain-disabled::before {
   content: "";
   position: absolute;
   inset: 0;
