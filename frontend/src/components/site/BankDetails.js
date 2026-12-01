@@ -4,11 +4,10 @@ import { toast } from "sonner";
 import { CONTACT } from "@/lib/site";
 import { Eyebrow, Reveal } from "./Motion";
 
-const CAPITEC_LOGO = "https://customer-assets-4nw71qhi.emergentagent.net/job_newgen-agency--1v7f0hti/artifacts/5e66b3e9e192c50c_capitec.jpg";
-
 const ROWS = [
   { label: "Bank", value: "Capitec Bank" },
   { label: "Account name", value: "NewGen Designs" },
+  { label: "Account type", value: "Savings account" },
   { label: "Account number", value: "2632210050", copy: true },
   { label: "Branch code", value: "470010", copy: true, note: "Universal branch code" },
   { label: "Reference", value: "Your name or invoice number" },
@@ -41,9 +40,7 @@ export const BankDetails = () => (
               Please use the details below for EFT payments, including your 50% project deposit.
             </p>
           </div>
-          <div className="relative h-[44px] w-[220px] shrink-0 self-start overflow-hidden sm:self-center" data-testid="capitec-logo">
-            <img src={CAPITEC_LOGO} alt="Capitec Bank logo" loading="lazy" className="absolute left-[-15px] top-[-102px] w-[250px] max-w-none" />
-          </div>
+          <img src="/images/capitec-logo.png" alt="Capitec Bank logo" width="600" height="117" className="h-11 w-auto shrink-0 self-start sm:h-12 sm:self-center" data-testid="capitec-logo" />
         </div>
         <dl className="divide-y divide-[#242424]/8 px-7 sm:px-10">
           {ROWS.map((r) => (

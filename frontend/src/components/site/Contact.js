@@ -52,7 +52,7 @@ export const Contact = () => {
 
   return (
     <section id="contact" data-testid="contact-section" className="bg-[#EDECE8] py-28 sm:py-36 lg:py-48">
-      <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-16 px-5 sm:px-8 lg:grid-cols-12 lg:gap-10 lg:px-12">
+      <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-16 px-5 sm:px-8 lg:grid-cols-12 lg:items-end lg:gap-10 lg:px-12">
         <div className="min-w-0 lg:col-span-5">
           <Eyebrow>Contact</Eyebrow>
           <h2 className="mt-6 text-4xl font-extrabold leading-[1.02] tracking-[-0.03em] text-[#242424] sm:text-5xl lg:text-6xl">

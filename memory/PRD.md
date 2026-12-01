@@ -21,6 +21,10 @@ User answers: no existing site (fresh start); WhatsApp 0754660909, email mdunyel
 - Contact: WhatsApp/call/email links + enquiry form → wa.me/27754660909 prefilled
 - SEO: title, description, OG, JSON-LD ProfessionalService, robots.txt; skip link, reduced-motion support
 
+## Iteration 18 (2026-12-01)
+- Contact: enquiry form bottom-aligned with contact details (lg:items-end)
+- Bank card: Capitec logo now a cropped local file /public/images/capitec-logo.png (loads reliably); added Account type: Savings account
+
 ## Iteration 17 (2026-12-01)
 - Founder name "Lukhanyo Luceata Mdunyelwa" + signature line (Founder & Web Developer) on Portfolio founder section; compact founder card on About page
 - Contact page bottom: formal Banking Details card (Capitec logo, account name NewGen Designs, acc 2632210050, universal branch code 470010, reference, copy buttons, proof-of-payment note); Toaster mounted
