@@ -7,6 +7,7 @@ import { Extras } from "@/components/site/Extras";
 import { Compare } from "@/components/site/Compare";
 import { Faq } from "@/components/site/Faq";
 import { Portfolio } from "@/components/site/Portfolio";
+import { Founder } from "@/components/site/Founder";
 import { Contact } from "@/components/site/Contact";
 
 export const AboutPage = () => (
@@ -38,6 +39,7 @@ export const PricingPage = () => (
 export const PortfolioPage = () => (
   <>
     <PageHeader title="Portfolio" eyebrow="Portfolio" lines={[{ text: "Our work," }, { text: "so far.", className: "text-[#FF751F]" }]} text="A selection of websites and designs we've created, with more on the way." />
+    <Founder />
     <Portfolio />
   </>
 );
